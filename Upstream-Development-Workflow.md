@@ -27,5 +27,15 @@ Without [Circle CI](https://circleci.com/product/), I propose we update our Cust
     * do your development
     * > lando push
     * this updates the banana multidev in Pantheon so you can show your work
-* Move the updated code into our custom upstream
-    * 
+* Move the updated code into a branch in our custom upstream
+    * create a branch in (cul-it/uls)[https://github.com/cul-it/uls] called banana   
+    * go to your development directory
+        * > git remote add custom-upstream https://github.com/cul-it/uls.git
+        * > git fetch custom-upstream
+        * > git branch -a
+        * you should see your branch of cul-it/uls listed like remotes/custom-upstream/banana
+        * > git checkout custom-upstream/banana
+        * > git merge origin/banana -m 'my updates for banana'
+        * > git checkout origin/banana
+    * go to (cul-it/uls)[https://github.com/cul-it/uls]
+    * open a pull request for banana
