@@ -15,7 +15,17 @@ There are now 3 sites using our custom remote.
 
 Without [Circle CI](https://circleci.com/product/), I propose we update our Custom Upstream this way:
 * Each developer makes a [multidev environment](https://pantheon.io/docs/multidev/) on upstream-library-cornell-edu
-    * clone the multidev Pantheon repo with git
-    * be sure to check out the branch of the repo that is named for the multidev environment so you won't clobber Dev
-        * See [Git Mode instructions here](https://pantheon.io/docs/multidev/#git-mode)
-    * > tt
+* Suppose your multidev was named banana
+* Make a lando environment to code/test in
+    * make a development directory and go to it
+    * > lando init pantheon
+    * Which site? should be upstream-library-cornell-edu
+    * > lando switch banana
+    * lando swiches to the git branch banana and does a lando pull
+    * > composer update
+    * composer pulls lots code into /vendor
+    * do your development
+    * > lando push
+    * this updates the banana multidev in Pantheon so you can show your work
+* Move the updated code into our custom upstream
+    * 
