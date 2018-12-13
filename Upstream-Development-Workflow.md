@@ -18,4 +18,4 @@ Without [Circle CI](https://circleci.com/product/), I propose we update our Cust
     * clone the multidev Pantheon repo with git
     * be sure to check out the branch of the repo that is named for the multidev environment so you won't clobber Dev
         * See [Git Mode instructions here](https://pantheon.io/docs/multidev/#git-mode)
-    * tt
+    * > tt
