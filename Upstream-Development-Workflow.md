@@ -35,7 +35,7 @@ Without [Circle CI](https://circleci.com/product/), I propose we update our Cust
         * > git branch -a
         * you should see your branch of cul-it/uls listed like remotes/custom-upstream/banana
         * > git checkout custom-upstream/banana
-          > git merge origin/banana -m 'my updates for banana'
-          > git checkout origin/banana
+        * > git merge origin/banana -m 'my updates for banana'
+        * > git checkout origin/banana
     * go to (cul-it/uls)[https://github.com/cul-it/uls]
     * open a pull request for banana
