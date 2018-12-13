@@ -4,7 +4,7 @@ Pantheon lets us insert a GitHub repo between their upstream and our Pantheon si
 
 [Pantheon document about Custom Upstreams](https://pantheon.io/docs/custom-upstream/)
 
-Our Custom Upstream is in [cul-it/uls](https://github.com/cul-it/uls). It is set up to use [Composer](https://getcomposer.org/) with a [nested doc-root](https://pantheon.io/docs/nested-docroot/). I'd like to discuss using Circle CI.
+Our Custom Upstream is in [cul-it/uls](https://github.com/cul-it/uls). It is set up to use [Composer](https://getcomposer.org/) with a [nested doc-root](https://pantheon.io/docs/nested-docroot/). I'd like to discuss using [Circle CI](https://circleci.com/product/).
 
 [Pantheon document about Composer Workflows](https://pantheon.io/docs/composer/)
 
@@ -37,5 +37,5 @@ Without [Circle CI](https://circleci.com/product/), I propose we update our Cust
         * > git checkout custom-upstream/banana
         * > git merge origin/banana -m 'my updates for banana'
         * > git checkout origin/banana
-    * go to (cul-it/uls)[https://github.com/cul-it/uls]
+* go to (cul-it/uls)[https://github.com/cul-it/uls]
     * open a pull request for banana
