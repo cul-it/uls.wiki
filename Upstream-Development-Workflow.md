@@ -1,6 +1,6 @@
 [About Git Remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
 
-Pantheon lets us insert a GitHub repo between their upstream and our Pantheon sites, so we can insert code into multiple sites from one place. The Pantheon version of the wordpress code is a remote of our GitHub repo, and our sites Pantheon repo is a remote of our GitHub repo (this last bit you have to set up manually if you want to use it).
+Pantheon lets us insert a GitHub repo between their upstream and our Pantheon sites, so we can insert code into multiple sites from one place. The Pantheon version of the wordpress code is a remote of our GitHub repo, and our sites Pantheon repo is a remote of our GitHub repo (this last bit you have to set up manually if you want to use it - see [Merge Conflict Resolution on this page](https://pantheon.io/docs/core-updates/#merge-conflict-resolution).
 
 [Pantheon document about Custom Upstreams](https://pantheon.io/docs/custom-upstream/)
 
