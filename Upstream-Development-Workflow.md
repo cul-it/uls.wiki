@@ -1,6 +1,6 @@
 [About Git Remotes](https://git-scm.com/book/en/v2/Git-Basics-Working-with-Remotes)
 
-Pantheon lets us insert a GitHub repo between their upstream and our Pantheon sites, so we can insert code into multiple sites from one place. The Pantheon version of the wordpress code is a remote of our GitHub repo, and our sites Pantheon repo is a remote of our GitHub repo (this last bit you have to set up manually if you want to use it - see [Merge Conflict Resolution on this page](https://pantheon.io/docs/core-updates/#merge-conflict-resolution).
+Pantheon lets us insert a GitHub repo between their upstream and our Pantheon sites, so we can insert code into multiple sites from one place. The Pantheon version of the wordpress code is a remote of our GitHub repo, and our sites Pantheon repo is a remote of our GitHub repo (this last bit you have to set up manually if you want to use it - see [Merge Conflict Resolution on this page](https://pantheon.io/docs/core-updates/#merge-conflict-resolution)).
 
 [Pantheon document about Custom Upstreams](https://pantheon.io/docs/custom-upstream/)
 
@@ -12,3 +12,10 @@ There are now 3 sites using our custom remote.
 * [library-cornell-edu](https://dashboard.pantheon.io/sites/1f29c9f5-b7f5-433b-b81b-24efbea4d257) The future Unified Library Site
 * [uls-psl](https://dashboard.pantheon.io/sites/07cf8819-fa92-44f0-b3e7-b8d5b656a54d) The future Physical Sciences Library site.
 * [upstream-library-cornell-edu](https://dashboard.pantheon.io/sites/e640ac70-a2e8-421a-a753-86025f24e509) the site we use for upstream development.
+
+Without [Circle CI](https://circleci.com/product/), I propose we update our Custom Upstream this way:
+* Each developer makes a [multidev environment](https://pantheon.io/docs/multidev/) on upstream-library-cornell-edu
+    * clone the multidev Pantheon repo with git
+    * be sure to check out the branch of the repo that is named for the multidev environment so you won't clobber Dev
+        * See [Git Mode instructions here](https://pantheon.io/docs/multidev/#git-mode)
+    * tt
