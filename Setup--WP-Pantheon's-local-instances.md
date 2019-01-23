@@ -10,15 +10,14 @@
 - Install Docker
 - Install Lando (`https://github.com/lando/lando/releases`) for setting up a WP local environment using a Pantheon recipe. When you install Lando, PLEASE DOWNLOAD THE BETA VERSION https://github.com/lando/lando/releases/tag/v3.0.0-beta.41 not the release candidate. The last one has so many issues.
 - Log in pantheon and create a new machine token under` account`.
-Once you create a new token:
-Run this Terminus (Pantheon's CLI) command in your terminal to authenticate
-`terminus auth:login --machine-token=<YOUR MACHINE TOKEN>`
 - In terminal:
 	- Create a folder for your WP site
 	- `lando init pantheon`
 	- Choose your pantheon account
 	- Choose site (ex:physicalsciences)
 	- `lando start`
+        - Once you have created a new token: Run this in your terminal for Pantheon authentication:
+          `lando terminus auth:login --machine-token=<YOUR MACHINE TOKEN>`
 	- `lando  pull` (pull from db, code, files from PANTHEON DEV)
 	- `lando info` (get the url to run your local WP site. Example:
             ... "urls": [
