@@ -16,7 +16,7 @@
 	- Choose your pantheon account
 	- Choose site (ex:physicalsciences)
 	- `lando start`
-        - Once you have created a new token: Run this in your terminal for Pantheon authentication:
+	- Once you have created a new token: Run this in your terminal for Pantheon authentication:
           `lando terminus auth:login --machine-token=<YOUR MACHINE TOKEN>`
 	- `lando  pull` (pull from db, code, files from PANTHEON DEV)
 	- `lando info` (get the url to run your local WP site. Example:
