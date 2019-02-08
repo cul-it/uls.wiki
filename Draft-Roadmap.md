@@ -3,7 +3,7 @@ Completed units
   - 2019-01-07: PSL went live
   - 2018-10-17: Vet went live
 
-Other units:
+Other units (to be prioritized):
   - WWW
   - Africana
   - Engineering
