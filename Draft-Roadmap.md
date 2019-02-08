@@ -18,7 +18,9 @@ Other units:
   - Math
   - Music 
   - OKU
-  
+
+(Should we break each down into major facets like: theme dev, content review/migration, accessibility, feature dev?)  
+
 Addressed Plugins
   - Ares
   - Hours
