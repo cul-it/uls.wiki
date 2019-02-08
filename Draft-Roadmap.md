@@ -19,7 +19,7 @@ Other units:
   - Music 
   - OKU
   
-Completed Plugins
+Addressed Plugins
   - Ares
   - Hours
   - SAML
