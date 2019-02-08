@@ -28,6 +28,7 @@ Addressed Plugins
   
 Other Plugins/Features:
   - spaces/equipment
+  - site search?
   - kaltura?
   - emergency banner (plugin needed?)
   
