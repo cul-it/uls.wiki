@@ -24,7 +24,7 @@
       		  "https://localhost:33041",
                    "`http://localhost:33042`"
                 ] ...)
-	- Go to your browser and open your WP instances (use http instead of https)
+	- Go to your browser and open your WP instances (use the https url from EDGE_SSL)
         - Get site admin credentials (ask `mb863@cornell.edu`)
 
 Other ways to setup a local environment:
