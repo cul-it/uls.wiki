@@ -4,16 +4,17 @@ Completed units
   - 2018-10-17: Vet went live
 
 Other units (to be prioritized):
+  1. JGSM (management)
+  2. Fine Arts
+
   - WWW
   - Africana
   - Engineering
-  - Fine Arts
   - ILR
   - Kroch Asia
   - RMC
   - Law
   - Annex
-  - JGSM
   - Mann
   - Math
   - Music 
@@ -39,3 +40,10 @@ Plugins no longer needed?
   - patron info, maybe others, going away when MyAccount moves to Blacklight?
   
   Jim: Somewhere I have a script that lists the active drupal modules by site for the Pantheon sites. I would need to update it with the new list of site aliases, and deal with the non-Pantheon drupal sites.
+
+Unit specific functionality:
+  - Law (Dan Blackaby, 3/7/2019): we have two JS plug-ins at law that we’re going to have to figure out how to migrate:
+      - https://law.library.cornell.edu/timeline
+      - https://law.library.cornell.edu/cptimeline
+
+ 
