@@ -39,19 +39,21 @@ https://exactmetrics.com/
 
 ***
 
-Kirki Toolkit
+## Kirki Toolkit
 The ultimate WordPress Customizer Toolkit
+http://aristath.github.io/kirki
 
 ***
 
-LibCal Hours
+## LibCal Hours
 Display library hours from LibCal.
-http://aristath.github.io/kirki
+Bt: Tahir Poduska
 
 ***
 
 ## WP-CFM
 WordPress Configuration Management
+https://forumone.github.io/wp-cfm/
 
 ***
 
