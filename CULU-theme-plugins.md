@@ -1,0 +1,61 @@
+## Advanced Custom Fields PRO
+Customize WordPress with powerful, professional and intuitive fields.
+https://www.advancedcustomfields.com/
+
+***
+
+## Akismet Anti-Spam
+Used by millions, Akismet is quite possibly the best way in the world to protect your blog from spam. It keeps your site protected even while you sleep. To get started: activate the Akismet plugin and then go to your Akismet Settings page to set up your API key.
+https://akismet.com/
+
+***
+	
+## Ares
+Display Ares information in Wordpress.
+By: By Adam Smith
+
+***
+
+## Better Font Awesome
+Better Font Awesome allows you to automatically integrate the latest available version of Font Awesome into your WordPress project, along with accompanying CSS, shortcodes, and TinyMCE icon shortcode generator.
+https://wordpress.org/plugins/better-font-awesome/
+***
+
+## Elementor
+The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design
+https://elementor.com
+
+***
+
+## Elementor Pro
+Elementor Pro brings a whole new design experience to WordPress. Customize your entire theme: header, footer, single post, archive and 404 page, all with one page builder.
+https://elementor.com
+
+***
+
+## Google Analytics Dashboard for WP (GADWP)
+Displays Google Analytics Reports and Real-Time Statistics in your Dashboard. Automatically inserts the tracking code in every page of your website.
+https://exactmetrics.com/
+
+***
+
+Kirki Toolkit
+The ultimate WordPress Customizer Toolkit
+
+***
+
+LibCal Hours
+Display library hours from LibCal.
+http://aristath.github.io/kirki
+
+***
+
+## WP-CFM
+WordPress Configuration Management
+
+***
+
+## WordPress Ultimate CSV Importer Pro
+Ultimate CSV Importer is an import tool that helps to build a WordPress site at the drop of a hat by importing Post, Page, Custom Post, Comments, WordPress Custom Fields & CustomPress fields, Reviews of WP Customer Reviews and SEO fields of All in One SEO. The plugin supports import of all Custom Post Types.
+https://www.smackcoders.com/wp-ultimate-csv-importer-pro.html?utm_source=web&utm_campaign=readme&utm_medium=wp_org
+
