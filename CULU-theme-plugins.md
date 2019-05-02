@@ -63,3 +63,9 @@ https://forumone.github.io/wp-cfm/
 Ultimate CSV Importer is an import tool that helps to build a WordPress site at the drop of a hat by importing Post, Page, Custom Post, Comments, WordPress Custom Fields & CustomPress fields, Reviews of WP Customer Reviews and SEO fields of All in One SEO. The plugin supports import of all Custom Post Types.
 https://www.smackcoders.com/wp-ultimate-csv-importer-pro.html?utm_source=web&utm_campaign=readme&utm_medium=wp_org
 
+***
+
+## WP Mail SMTP
+https://wpforms.com/
+Added WP SMTP Mail plugin to the upstream and described how to configure it here:
+https://github.com/cul-it/ci-jenkins-pantheon-wordpress/blob/master/README.md
