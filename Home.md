@@ -5,7 +5,7 @@
 * [CULU theme plugins](https://github.com/cul-it/uls/wiki/CULU-theme-plugins)
 * [Setup WP Pantheon's local instances](https://github.com/cul-it/uls/wiki/Setup--WP-Pantheon's-local-instances)
 * [Upstream Development Workflow](https://github.com/cul-it/uls/wiki/Upstream-Development-Workflow)
-* [WP Email configuration]()
+* [WP Email configuration](https://github.com/cul-it/uls/wiki/WP-Email-configuration)
 
 ***
 
