@@ -6,6 +6,7 @@
 * [Setup WP Pantheon's local instances](https://github.com/cul-it/uls/wiki/Setup--WP-Pantheon's-local-instances)
 * [Upstream Development Workflow](https://github.com/cul-it/uls/wiki/Upstream-Development-Workflow)
 * [WP Email configuration](https://github.com/cul-it/uls/wiki/WP-Email-configuration)
+* [Example WordPress Composer](https://github.com/cul-it/ci-jenkins-pantheon-wordpress/blob/master/README.md)
 
 ***
 
