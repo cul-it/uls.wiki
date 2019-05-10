@@ -54,13 +54,13 @@ to just above
 * git add -A
 * git commit -m 'inital setup'
 * git push
-* set up the email secrets using terminus secrets (see [Email configuration](#email))
+* set up the email secrets using terminus secrets (see [Email configuration](https://github.com/cul-it/uls/wiki/WP-Email-configuration))
 * go back to the site dashboard on Pantheon
 * put the site in SMTP development mode (so plugins can create directories/files when they are activated)
 * go to <dev site url>/wp/wp-admin (Visit Development Site)
 * install wordpress
 * log in to wordpress
 * activate all your plugins
-    * [configure SMTP email](#email)
+    * [configure SMTP email](https://github.com/cul-it/uls/wiki/WP-Email-configuration)
 * select your theme
 * back in Pantheon, commit any changes made during installation using the SMTP Development Mode commit function.
