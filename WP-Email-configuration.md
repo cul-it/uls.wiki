@@ -1,5 +1,9 @@
 * Install terminus secrets: https://github.com/pantheon-systems/terminus-secrets-plugin
 * Set a secret for each site (dev,test,live) with the key 'SMTP_PW' and the correct value (ask for it)
+
+```
+terminus secrets:set [site].[dev,test,live] SMTP_PW [redacted]
+```
 * Activate the plugin 'WP Mail SMTP'
 * In the settings for WP Mail SMTP:
     * From Email: libsys-mailer@cornell.edu
