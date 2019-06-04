@@ -12,3 +12,6 @@
 
 * [Terminology](https://github.com/cul-it/uls/wiki/Terminology)
 
+***
+
+* [CULU CHILD theme](https://github.com/cul-it/uls/wiki/CULU-child-theme)
