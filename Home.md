@@ -23,4 +23,5 @@
 
 ***
 
+* [CULU theme](https://github.com/cul-it/uls/wiki/CULU-THEME)
 * [CULU CHILD theme](https://github.com/cul-it/uls/wiki/CULU-child-theme)
