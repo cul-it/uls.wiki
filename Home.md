@@ -5,6 +5,11 @@
 
 ***
 
+* [CULU theme](https://github.com/cul-it/uls/wiki/CULU-theme)
+* [CULU CHILD theme](https://github.com/cul-it/uls/wiki/CULU-child-theme)
+
+***
+
 * [CUL plugin development](https://github.com/cul-it/uls/wiki/CUL-plugin-development)
 * [CULU theme plugins](https://github.com/cul-it/uls/wiki/CULU-theme-plugins)
 * [Setup WP Pantheon's local instances](https://github.com/cul-it/uls/wiki/Setup--WP-Pantheon's-local-instances)
@@ -21,7 +26,3 @@
 
 * [Terminology](https://github.com/cul-it/uls/wiki/Terminology)
 
-***
-
-* [CULU theme](https://github.com/cul-it/uls/wiki/CULU-theme)
-* [CULU CHILD theme](https://github.com/cul-it/uls/wiki/CULU-child-theme)
