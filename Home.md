@@ -23,6 +23,8 @@
 * [Forms Creation Guide](https://github.com/cul-it/uls/wiki/Forms-Creation-Guide)
 
 ***
+[Libcal Library IDs](https://github.com/cul-it/uls/wiki/Libcal-libraries-ID)
+
+***
 
 * [Terminology](https://github.com/cul-it/uls/wiki/Terminology)
-
