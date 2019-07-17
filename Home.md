@@ -23,11 +23,11 @@
 * [Forms Creation Guide](https://github.com/cul-it/uls/wiki/Forms-Creation-Guide)
 
 ***
+
 * [Libcal Library IDs](https://github.com/cul-it/uls/wiki/Libcal-libraries-ID)
 
 ***
 
-***
 * [Icons for custom posts](https://developer.wordpress.org/resource/dashicons/#wordpress-alt)
 
 ***
