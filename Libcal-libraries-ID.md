@@ -16,6 +16,8 @@ Law Circulation `3476`
 
 Library Annex `3326`
 
+Makerspace ID `8658`
+
 Management Library w/Johnson ID `3340`
 
 Mann Library `1707`
@@ -29,6 +31,8 @@ Olin Library `2818`
 Ornithology Library `3329`
 
 Physical Sciences Library `3340`
+
+Rare ID `3325`
 
 Uris Library `2830`
 
