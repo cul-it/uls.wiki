@@ -27,4 +27,9 @@
 
 ***
 
+***
+* [Icons for custom posts](https://developer.wordpress.org/resource/dashicons/#wordpress-alt)
+
+***
+
 * [Terminology](https://github.com/cul-it/uls/wiki/Terminology)
