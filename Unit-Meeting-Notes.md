@@ -1,3 +1,14 @@
+## 8/12/19 - Makerspace
+
+* Email icon - would like to see that sent to the unit itself, i.e. makerspace-l@cornell.edu or a qualtrics form that goes to the makerspace staff
+*  ALL LIBRARIES at the top is confusing, especially since the logo right above it goes to the same url
+*  The hours next to All Libraries is confusing - think that it could seem like it should show makerspace hours
+*  Don't like the big search the catalog or the site underneath the Makerspace name.  No need to search the catalog from the makerspace site expecially since there is a search option in the upper right corner
+*  Would like to see the field for Reference and their phone # removed from the footer
+*  Would like to be able to change the "Circulation" desk to "Help Desk" in the footer
+*  Would love to have some user testing done, particularly around finding the Multimedia Studio and the search box
+
+
 ## 8/12/19 - ILR
 
 * Email icon is worth discussion - what email account this might go to - would prefer not going to main CUL form
