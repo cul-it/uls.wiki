@@ -1,0 +1,60 @@
+## 8/12/19 - ILR
+
+* Email icon is worth discussion - what email account this might go to - would prefer not going to main CUL form
+* Having All Libraries at the top… Is a concern
+* The overall hours page is useful but they will miss seeing Catherwood hours and be buried back in the main CUL site
+* This would be somewhere to tighten up “All Libraries” vs “CU Library” wording/branding
+* This bar with CUL-specific things to change to things that are more useful to the specific unit - potential?
+* Short term best approach to put necessary items on the main page in a content block that can't be added to navigation
+* Actively direct patrons away from Ask a Librarian form
+* Catalog search does do the discovery layer search
+* Naming it Catalog is difficult to describe to patrons
+* Maybe call it Library Catalog or Library Resources
+* Change color of top search box to match page colors
+* DigitalCommons as top level nav - Keep at top level is preference
+* Move course reserves to Services
+* Valuable to have all of the Book of the Month
+* Keep Kheel Center as it is within Catherwood site
+* Separate visitor information to its own page - Add a map to page for Google Maps
+* Stacks maps/floor plans for Catherwood - would like to have this in the new style/interactive
+* New films section - to make a decision on this in the next couple of weeks
+* Symbol of the clock is what is used for unavailable items in the catalog - confusing to have with the Hours on the banner
+* Branding issues brought up about the logo, font, and not correlating to other CUL items
+
+
+## 8/7/19 - Management
+
+* Pull Management Events only
+* Default search to “this site” in both locations
+* FAQs - pulling in a couple of databases - CQ Interactive, CB Insights
+* Sort by (A-Z) add to the Databases, FAQs, Search Results
+* Remove - need for Flash on the How-To Videos 
+* New Books pull - feed in 20-30; we still need to figure out how to feed in Management Library owned items (Management, ILR, Annex) MARC 902a purchase funding jgsm; 902b - lists the ownership of the book.  Holdings.loc:jgsm
+* Add a form for Management only; change the email to mgtref@cornell.edu
+* Move contact info on the Help page
+* Adjust Full hours text
+* Do some styling on the hours that are fed in from Libcal
+* Use the Library - add content
+* Basic content for the News & Events landing page
+* Content for the landing pages 
+* Treat JConnect as a social media icon (bottom of the list) or add JConnect the footer as a link
+* Email icon could go the Help Form
+* Books & Journals - option for a search box that would link out to the library catalog, or alternative language for the time being
+* Add column for “Popular Databases” 
+
+
+## 8/2/19 - Law
+
+* Clinical Program timeline and a way to export it – json or xml potentially; export from drupal.  There can be a gap in availability of this timeline.  Manolo will look into options. 
+* Keep Law Timeline – when they’re ready; accessibility of the timeline is problematic (luxury items but mandatory to go live)
+* Library Liaison List – facet searching options should work to combine options for faculty and liaisons
+* Library Faculty – bios page is duplicated on both Law’s site and the Law School’s site.  *Dan will talk with staff about the new profiles**
+* Info management librarians have bios on the website but not on the law school website.  Have the staff profile but then link out to the law school for full bio.
+* Confluence might be an option – would need a demo of what this might look; need viewing and editing access.  Separate control of their own content pages.  There are some graphics.  This is an employee manual essentially.  Access to folders and files.  
+* If there is a pdf – we’ll make it a static page.  Maps will be an interactive map on the page. 
+* Migrate over policy page but they may delete and then redirect. 
+* Law Chat queue – comm 100; where does LibAnswers fit into all of this;  3rd company options.  Maybe we just keep Comm 100.  How to redirect to Law if there is a legal question that comes through.  *Dan will see about ditching the chat function and moving to the form. *We will check about making it easy to redirect through LibAnswers to Law for legal questions. 
+* Law Collections – pdfs – migrate to the digital collections page.  Meet with Melissa to go through <lawcollections.library.cornell.edu>  Subject Indexes are problematic (delay may be a possibility)
+* How searchable will the special collections be?  Metadata options.  Don’t want to let contributors do their own metadata. 
+* Will reach back out the week of August 19th to let Dan know where we are in the migration process. 
+* Law School Logo
