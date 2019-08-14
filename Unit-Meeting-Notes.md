@@ -1,3 +1,15 @@
+## 8/13/19 - Annex
+
+* Change footer address to bookbank dr
+* The email icon - they go to the ref desk and that can take up to 3 days to get the request to the Annex; that email should go to: libannex@cornell.edu
+* Why do we have hours and ask a librarian as common fields?  The All Libraries makes sense, he thinks.  It’s confusing that there is an option for hours and contact for all the libraries and the specific location that are so close together.  
+* We don’t need to different things that would like to the same place.  
+* No need for a search box for the Annex - the search icon in the upper right hand corner is enough.  Makes them think that only items in the Annex are being searched.
+* The banner image makes you think that the collection is a browsing collection
+* Mod 5 might make for a good photos; Cammie will take some photos this afternoon and we will change out the banner photo before launching
+* Cammie and Andy will be the future content editors 
+
+
 ## 8/12/19 - Makerspace
 
 * Email icon - would like to see that sent to the unit itself, i.e. makerspace-l@cornell.edu or a qualtrics form that goes to the makerspace staff
