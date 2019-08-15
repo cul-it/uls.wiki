@@ -1,6 +1,6 @@
 ## 8/15/19 - Engineering
 
-*Potential to add the exhibits as a blog post, possibly an html page
+* Potential to add the exhibits as a blog post, possibly an html page
 Have a student try entering them as a blog post or a page and see what the content will look at.  If format changes a bit that’s ok, it’s the secondary view for the exhibit essentially - the main purpose is the exhibit
 * Where are the print books - the shelving guide we’ll rename to shelving guide
 * Consolidate the print books 
