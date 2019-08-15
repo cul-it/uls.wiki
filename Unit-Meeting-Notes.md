@@ -1,3 +1,27 @@
+## 8/15/19 - Engineering
+
+*Potential to add the exhibits as a blog post, possibly an html page
+Have a student try entering them as a blog post or a page and see what the content will look at.  If format changes a bit that’s ok, it’s the secondary view for the exhibit essentially - the main purpose is the exhibit
+* Where are the print books - the shelving guide we’ll rename to shelving guide
+* Consolidate the print books 
+* Check the accessing the collection page and delete the links that are broken - send a reminder to Jeremy to take a look and revise
+* Engineering library hours - it should say Open 24 hrs.  Closed thanksgiving break, and the holiday break between christmas and new year’s - double check LibCal.  Access for anyone with a Cornell ID.
+* Banner image is a sample, that can be changed.  The color on the search boxes can be adjusted to what color that you’d like.  Upload any photos into Box and we can work the color palette to work with those images.
+* Staff profiles - Jeremy, Jill, & Christina.  Add additional fields as necessary.  Jill can showcase her resume via linkedin and orcid id.
+* Databases - display is a bit different, they are tagged by topic and you can filter down accordingly.  
+* Wants to keep the problem solved blog - kind of a public announcement venue.  
+* Subject liaisons is all there and Leah is accounted for.  Remove Egineering Gerenal and add in Science and Technology Studies (jeremy is the liaison).
+* Can add teh course reserves module - yes, Jeremy would like that. 
+* Change the passkey from a page to a direct link out to the main CUL site.  
+* Adding something to avoid the web crawlers that would help to avoid spam.  
+* Keep the reference number, goes to Jeremy.  Remove Circulation - no circ desk.
+* Keep the Annex & ILl page - no redirect
+* Jeremy will set the exceptions on the study rooms in libcal
+* Pull in from problem solved fed in onto the home page
+* New books will be from the catalog - TA, TK, TQ,  - actually all of T.  The mann site will be decommissioned in the beginning of the new year
+* Fine with launching when the site is ready - ok if it is mid-semester. 
+
+
 ## 8/15/19 - Mann
 
 * Nick to address remediation within the next couple of weeks after start of the semester deadline items have been handled
