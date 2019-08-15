@@ -1,3 +1,14 @@
+## 8/15/19 - Mann
+
+* Nick to address remediation within the next couple of weeks after start of the semester deadline items have been handled
+* Updated floor maps will be static unless there is time to make them interactive
+* Virtual exhibits - seeking archival exemption but would like to get them into spotlight
+* Time estimates to be created on what it will take to either remediate virtual exhibits or move to spotlight
+* Meeting with appropriate Mann staff on virtual exhibits plan
+* Nick to look for original image of daily haiku background and update haiku site banner
+* Kevin to continue working on floor maps
+* Schedule check in after Nick has had some time to work on remediation
+
 ## 8/13/19 - Annex
 
 * Change footer address to bookbank dr
