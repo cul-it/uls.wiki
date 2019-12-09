@@ -4,7 +4,7 @@
 - Go to Test env, and click on the Database/File section on pantheon's left sidebar menu, so you copy DB and files (media) from live to test.
 - Select Dev, and click on the Database/File section on pantheon's left sidebar menu.
 - Update to the latest upstream.
-- On your local, clone the DEV site (if you already have a local cloned site, make sue your pull to the latest
+- On your local, clone the DEV site (if you already have a local cloned site, make sure your pull to the latest
 - Go to the folder of your local conned site and run composer install
 - Commit and push your changes
 - Go to dev on pantheon and visit your development site.
