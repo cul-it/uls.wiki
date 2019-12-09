@@ -5,6 +5,10 @@
 
 ***
 
+* [Update live units to the latest upstream](https://github.com/cul-it/uls/wiki/Updating-live-sites-to-the-latest-upstream)
+
+***
+
 * [CULU theme](https://github.com/cul-it/uls/wiki/CULU-theme)
 * [CULU CHILD theme](https://github.com/cul-it/uls/wiki/CULU-child-theme)
 
