@@ -1,4 +1,4 @@
-- Go to Dev env and make sure, site is in GIT mode
+- Go to Dev env and make sure site is in GIT mode
 - Go to live environment
 - Make a backup of the site
 - Go to Test env, and click on the Database/File section on pantheon's left sidebar menu, so you copy DB and files (media) from live to test.
