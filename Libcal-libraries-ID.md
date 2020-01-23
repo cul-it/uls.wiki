@@ -26,7 +26,7 @@ Mathematics Library `3327`
 
 Music Library `3328`
 
-Olin Library `2818`
+Olin Library `2830`
 
 Ornithology Library `3329`
 
@@ -34,6 +34,6 @@ Physical Sciences Library `10937`
 
 Rare ID `3325`
 
-Uris Library `2830`
+Uris Library `2818`
 
 Veterinary Library `3331`
