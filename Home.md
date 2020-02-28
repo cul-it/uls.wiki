@@ -9,8 +9,8 @@
 
 ***
 
-* [CULU theme & child](https://github.com/cul-it/uls/wiki/CULU-theme)
-* 
+* [CULU parent and child themes](https://github.com/cul-it/uls/wiki/CULU-theme)
+
 
 ***
 
