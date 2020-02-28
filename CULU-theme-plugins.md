@@ -70,6 +70,8 @@ https://wpforms.com/
 Added WP SMTP Mail plugin to the upstream and described how to configure it here:
 https://github.com/cul-it/ci-jenkins-pantheon-wordpress/blob/master/README.md
 
+***
+
 ## WP RSS Aggregator
 Process for selecting New Books URL:
 
