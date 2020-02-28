@@ -69,3 +69,18 @@ https://www.smackcoders.com/wp-ultimate-csv-importer-pro.html?utm_source=web&utm
 https://wpforms.com/
 Added WP SMTP Mail plugin to the upstream and described how to configure it here:
 https://github.com/cul-it/ci-jenkins-pantheon-wordpress/blob/master/README.md
+
+## WP RSS Aggregator
+Process for selecting New Books URL:
+
+Navigate to https://newcatalog.library.cornell.edu
+Select the Unit Library from the Library Location filter in the left hand column
+On the Unit Library location results page, scroll down to the bottom of the filters to Date Acquired
+Select "Since last month" in the Date Acquired filters
+On that results page, click on the RSS Feed icon directly above the search results.
+Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress instance
+
+***
+
+
+
