@@ -14,9 +14,7 @@
 
 ***
 
-* [CUL plugin development](https://github.com/cul-it/uls/wiki/CUL-plugin-development)
 * [CULU theme plugins](https://github.com/cul-it/uls/wiki/CULU-theme-plugins)
-* [Plugin Documentation](https://github.com/cul-it/uls/wiki/Plugin-Documentation)
 
 ***
 
