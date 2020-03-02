@@ -1,6 +1,6 @@
 # Welcome to the uls wiki!
 
-* [Best practices and principles](https://github.com/cul-it/uls/wiki/Best-practices-and-principles)
+* [**Best practices and principles**](https://github.com/cul-it/uls/wiki/Best-practices-and-principles)
 
 ***
 
