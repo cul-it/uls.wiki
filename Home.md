@@ -1,5 +1,9 @@
 # Welcome to the uls wiki!
 
+* [Best practices and principles](https://github.com/cul-it/uls/wiki/Best-practices-and-principles)
+
+***
+
 * [CLO Roadmap](https://cornell.app.box.com/file/469754403750)
 * [Draft Roadmap](https://github.com/cul-it/uls/wiki/Draft-Roadmap)
 
