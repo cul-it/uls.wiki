@@ -7,6 +7,7 @@ Pantheon (Upstream updates, deployment, backup, etc)
 UX Design
 - Theme design
 - Child design
+- Browser testing
 
 ***
 
@@ -32,6 +33,12 @@ Elementor (content creation)
 
 
 Custom plugin development
+
+
+***
+
+
+Accessibility
 
 
 ***
