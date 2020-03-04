@@ -23,6 +23,12 @@ Better Font Awesome allows you to automatically integrate the latest available v
 https://wordpress.org/plugins/better-font-awesome/
 ***
 
+## Custom Loop Widget
+Create a widget in Elementor for selecting Custom Post Loops for various unit Custom Post Types. Each unit has different fields and ways to display these post types and this plugin brings them all into a central location and creates a drag-and-drop widget in Elementor with a dropdown to select the loop needed.
+https://github.com/cul-it/wp-custom-loop-widget
+By Kevin Kidwell
+***
+
 ## Elementor
 The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design
 https://elementor.com
