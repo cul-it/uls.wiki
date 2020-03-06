@@ -5,6 +5,8 @@
   - Sara and Kevin met with Asia stakeholders to review content and make information architecture improvement suggestions.
   - Content migrations: Mann finished, Olin/Uris in progress, Asia started.
   - Continued work on creating accessible floormaps for units
+  - In the process of scheduling meetings with unit stakeholders for review
+  - Content team meeting once a week
 
 **Development Summary (Adam):**
   - Adam met with developers to decide on project structure, communication workflows, etc. Twice weekly developer check in meetings have started.
