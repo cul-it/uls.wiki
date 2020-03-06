@@ -23,7 +23,7 @@
 
 **March 2020 Milestones:**
   - Optimize Course Reserves for better performance
-  - Continue Olin/Uris and Asia content migrations
+  - Continue Olin/Uris content migration
   - Continue Asia & ILR floormaps
   - Meet with Mann & Olin stakeholders for progress update
   - Check in with ILR on WIT - continued issues that need addressing?
