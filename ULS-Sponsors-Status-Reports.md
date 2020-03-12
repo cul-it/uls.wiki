@@ -1,3 +1,7 @@
+## 2020-04-09
+At meeting on 2020-03-12, Simeon asked for an update in the next meeting about Spotlight accessibility remediation effort needed.
+
+
 ## 2020-03-12
 
 **Content Summary (Sara):**
