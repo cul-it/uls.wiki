@@ -12,7 +12,7 @@
   - Frances reported a bug in his output that he is investigating.
   - Greg has the new server provisioned.
   - Kevin has agreed to take over the Ares Wordpress plugin and when the new service is deployed he will update it and test it on the development instance of Music site.
-  - Learned 4/2 that all physical reserves may be replaced with electronic equivalents? If so, the current service should no longer 
+    - Learned 4/2 that all physical reserves may be replaced with electronic equivalents? If so, the current service should no longer have to do Voyager lookups and the performance issue should be moot. Even in that case, I think we should still press forward with this, but then it would be purely on our own timeline. 
   
 **Spotlight accessibility:**
   - Kevin ran SiteImprove, scored 61.8.
@@ -27,7 +27,7 @@
   - Mann and ILR floor maps have been finished and Olin has been started.
   - Olin and Asia content migrations have started.
   - Mann virtual exhibits have been handed off to the Outreach Team to finalize.
-  - Olin exhibits are being migrated to Spotlight
+  - Olin exhibits are being migrated to Spotlight.
   - Current newsletter approach used for ILR is working well, but we may standardize on a different approach pending an exploration of Mann's requirements.
   - Students continue to work on the Law Timeline accessibility issue.
   - Overall students continue to work effectively remotely. Looking to hire another student worker.
