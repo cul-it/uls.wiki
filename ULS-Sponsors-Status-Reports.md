@@ -13,6 +13,7 @@
   - Greg has the new server provisioned.
   - Kevin has agreed to take over the Ares Wordpress plugin and when the new service is deployed he will update it and test it on the development instance of Music site.
     - Learned 4/2 that all physical reserves may be replaced with electronic equivalents? If so, the current service should no longer have to do Voyager lookups and the performance issue should be moot. Even in that case, I think we should still press forward with this, but then it would be purely on our own timeline. 
+  - Frances has started creating tests for the course reserves availability to ensure that we don't accidentally introduce breaking changes in the future.
   
 **Spotlight accessibility:**
   - Kevin ran SiteImprove, scored 61.8.
