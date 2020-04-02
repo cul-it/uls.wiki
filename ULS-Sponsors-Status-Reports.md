@@ -44,7 +44,7 @@
   - Note that CIT software map is going away in the Summer.
   - Nick returns to work at the end of April (23 or 24), at which point, he will be engaged in work developing the features for equipment, events and spaces.
   - Adam following up on one of our plugin subscriptions.
-
+  - Adam and Simeon are discussing a plan to migrate and remediate accessibility for all remaining Drupal 7,8 sites ahead of end-of-life of both platforms in November 2021.
 
 ## 2020-03-12
 
