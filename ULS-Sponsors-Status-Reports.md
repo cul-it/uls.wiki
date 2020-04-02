@@ -1,5 +1,49 @@
 ## 2020-04-09
-At meeting on 2020-03-12, Simeon asked for an update in the next meeting about Spotlight accessibility remediation effort needed.
+
+**Unit site related COVID-19 updates:**
+  - Staff worked with unit stakeholders to make sure hours/closures were entered and displayed correctly.
+  - The library emergency banner (now displaying the COVID-19 message) has been deployed all unit sites (except Law, as instructed by Library Communications). 
+  - An updated University Communications emergency banner has been deployed on all unit sites.
+  - To make librarian chat functionality more visible, new Springshare chat slider widgets have been deployed to Mann, Olinuris, and Engineering, and we are awaiting any decisions to add it to additional services such as unit sites.   
+  - Library Directors decided to change the Ask a Librarian URL from https://www.library.cornell.edu/ask/email to https://www.library.cornell.edu/ask on all unit sites because of the current situation and making sure any user who clicks on that link sees all of the contact options available to them.
+ 
+**Course Reserves:**
+  - John's coding is finished and he is testing.
+  - Frances reported a bug in his output that he is investigating.
+  - Greg has the new server provisioned.
+  - Kevin has agreed to take over the Ares Wordpress plugin and when the new service is deployed he will update it and test it on the development instance of Music site.
+  - Learned 4/2 that all physical reserves may be replaced with electronic equivalents? If so, the current service should no longer 
+  
+**Spotlight accessibility:**
+  - Kevin ran SiteImprove, scored 61.8.
+  - Accessibility issues are a mix of template/system and content.
+  - Lynette will be upgrading Spotlight to the latest version to see if there are accessibility fixes included.
+  - Kevin will re-run SiteImprove after the Spotlight upgrade.
+  - After the upgrade is completed, Kevin and Melissa will compile an inventory of accessibility issues in Github to represent the work split by template/system and content and come up with estimates.
+  - We will make a proposal to Simeon for remediation work.
+  - Kevin also suggests giving curators accessibility training.
+  
+**Other content updates:**
+  - Mann and ILR floor maps have been finished and Olin has been started.
+  - Olin and Asia content migrations have started.
+  - Mann virtual exhibits have been handed off to the Outreach Team to finalize.
+  - Olin exhibits are being migrated to Spotlight
+  - Current newsletter approach used for ILR is working well, but we may standardize on a different approach pending an exploration of Mann's requirements.
+  - Students continue to work on the Law Timeline accessibility issue.
+  - Overall students continue to work effectively remotely. Looking to hire another student worker.
+  - Accessibilty compliance: Sara, Tobi and Andy will be meeting to do intial brainstorming and report out to the group.
+  - Kevin did LigGuide accessibility training.
+
+**Other development updates:**
+  - Kevin fixed display issues with library hours.
+  - Manolo finished work to improve the display of the internal site searches that will go live
+
+**Other issues and questions:**
+  - The hiring freeze means that we can't hire the contract developer. (We had gotten resumes for two strong candidates.)
+  - Does the freeze on discretionary spending impact the project? (Paid plugins, etc.)
+  - Note that CIT software map is going away in the Summer.
+  - Nick returns to work at the end of April (23 or 24), at which point, he will be engaged in work developing the features for equipment, events and spaces.
+  - Adam following up on one of our plugin subscriptions.
 
 
 ## 2020-03-12
