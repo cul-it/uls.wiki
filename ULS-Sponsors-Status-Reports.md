@@ -23,6 +23,7 @@
   - After the upgrade is completed, Kevin and Melissa will compile an inventory of accessibility issues in Github to represent the work split by template/system and content and come up with estimates.
   - We will make a proposal to Simeon for remediation work.
   - Kevin also suggests giving curators accessibility training.
+  - As we add more exhibits into Spotlight, we're seeing the need for improved functionality.  Not an immediate concern but will be needed.
   
 **Other content updates:**
   - Mann and ILR floor maps have been finished and Olin has been started.
