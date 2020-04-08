@@ -39,7 +39,7 @@
 
 **Other issues and questions:**
   - The hiring freeze means that we can't hire the contract developer. (We had gotten resumes for two strong candidates.)
-  - Does the freeze on discretionary spending impact the project? (Paid plugins, etc.)
+  - Does the freeze on discretionary spending impact the project? (Paid plugins, etc.) According to Nancy Bolduc: "you will probably need approval from Simeon/Ezra. A strong business purpose would definitely help. I wish I could tell you more but we don’t know yet how all of this will affect our FY21 budget."
   - Note that CIT software map is going away in the Summer.
   - Nick returns to work at the end of April (23 or 24), at which point, he will be engaged in work developing the features for equipment, events and spaces.
   - Adam following up on one of our plugin subscriptions.
