@@ -8,10 +8,7 @@
   - Library Directors decided to change the Ask a Librarian URL from https://www.library.cornell.edu/ask/email to https://www.library.cornell.edu/ask on all unit sites because of the current situation and making sure any user who clicks on that link sees all of the contact options available to them.
  
 **Course Reserves:**
-  - John's coding is finished and he is testing.
-  - Frances reported a bug in his output that he is investigating.
-  - Greg has the new server provisioned.
-  - Kevin has agreed to take over the Ares Wordpress plugin and when the new service is deployed he will update it and test it on the development instance of Music site.
+  - John's coding is finished, tested and deployed to a new server that Greg has provisioned. As of Wednesday, we have a development instance of Music successfully running an updated Ares plugin for Wordpress that is using the new service. Greg is currently doing more configuration work on the server.
   - Learned 4/2 that all physical reserves may be replaced with electronic equivalents? If so, the current service should no longer have to do Voyager lookups and the performance issue should be moot. Even in that case, I think we should still press forward with this, but then it would be purely on our own timeline. 
   - Frances has started creating tests for the course reserves availability to ensure that we don't accidentally introduce breaking changes in the future.
   
