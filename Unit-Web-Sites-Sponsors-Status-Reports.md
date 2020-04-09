@@ -1,10 +1,19 @@
+## 2020-05-14
+
+Andy's notes about the format of the update:
+  - We should assume that Danianne and Simeon might not have read the agenda prior to the meeting.
+  - We should therefore (and in the interest of time) lead with an “executive summary” of some sort describing our overall progress on the roadmap as we see it (whether or not we’re on 
+  - It sounds like Danianne felt that the amount of content we included was helpful, and I’m thinking if we just clearly mark everything else as “detailed updates” or something and put it below the executive summary, that will address Simeon’s concerns about not getting an overall sense from us of how we’re doing.
+
+Simeon confirmed this in subsequent communications: "The thing I want is to clearly understand what is work on UWS roadmap vs. other, and thus get a sense of how well we are doing on that"
+
 ## 2020-04-09
 
 **Unit site related COVID-19 updates:**
   - Staff worked with unit stakeholders to make sure hours/closures were entered and displayed correctly.
   - The library emergency banner (now displaying the COVID-19 message) has been deployed all unit sites (except Law, as instructed by Library Communications). 
   - An updated University Communications emergency banner has been deployed on all unit sites.
-  - To make librarian chat functionality more visible, new Springshare chat slider widgets have been deployed to Mann, Olinuris, and Engineering, and we are awaiting any decisions to add it to additional services such as unit sites.   
+  - To make librarian chat functionality more visible, new Springshare chat slider widgets have been deployed to unit sites.   
   - Library Directors decided to change the Ask a Librarian URL from https://www.library.cornell.edu/ask/email to https://www.library.cornell.edu/ask on all unit sites because of the current situation and making sure any user who clicks on that link sees all of the contact options available to them.
  
 **Course Reserves:**
