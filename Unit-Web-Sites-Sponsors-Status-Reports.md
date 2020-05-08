@@ -15,15 +15,15 @@ Simeon confirmed this in subsequent communications: "The thing I want is to clea
 
 **April goals completed:**
   - Optimize Course Reserves for better performance/ Implement new course reserves:
-      -- New API in production and all sites updated to use it:
-            --- https://catherwood.library.cornell.edu/reserve/
-            --- https://music.library.cornell.edu/course-reserves/
-            --- https://law.library.cornell.edu/current-course-reserves/
-            --- https://johnson.library.cornell.edu/reserve/
-            --- https://mannlib.cornell.edu/course-reserves
-            --- https://www.library.cornell.edu
-      -- A few (minor) post-production bugs were fixed.
-      -- Discussions took place around better linking to resources. This has been tabled for now, but may be revisited in the future.
+      - New API in production and all sites updated to use it:
+          - https://catherwood.library.cornell.edu/reserve/
+          - https://music.library.cornell.edu/course-reserves/
+          - https://law.library.cornell.edu/current-course-reserves/
+          - https://johnson.library.cornell.edu/reserve/
+          - https://mannlib.cornell.edu/course-reserves
+          - https://www.library.cornell.edu
+      - A few (minor) post-production bugs were fixed.
+      - Discussions took place around better linking to resources. This has been tabled for now, but may be revisited in the future.
   - Meet with Mann & Olin stakeholders for progress update
   - Mann & Olin Floormaps
   - Fine Arts and Asia Floormaps
@@ -32,22 +32,22 @@ Simeon confirmed this in subsequent communications: "The thing I want is to clea
       - Currently four students are working on this until 5/20. One student started, another joined once Olin/Uris content migration was completed, and two more students who finished work on Makerspace joined the effort. (Asia's content is quite large and complex compared to other unit sites.)
   - Compliance work - begin thinking about how we handle continuing to meet compliance, how do IT & unit stakeholders work together?
   - Accessibility check, double-check all sites
-      -- Africana 99.3
-      -- Asia 94.5
-      -- Engineering 96.8
-      -- Fienarts 97.6
-      -- ILR 97.5
-      -- Management 98.8
-      -- Law 98.4
-      -- Annex 99.2
-      -- Mann 97.5
-      -- Math 99.4
-      -- Music 98.8
-      -- OlinUris 99.8
-      -- PSL 98.1
-      -- Rare 98.3
-      -- Hotel 99.2
-      -- Vet 99.3
+      - Africana 99.3
+      - Asia 94.5
+      - Engineering 96.8
+      - Finearts 97.6
+      - ILR 97.5
+      - Management 98.8
+      - Law 98.4
+      - Annex 99.2
+      - Mann 97.5
+      - Math 99.4
+      - Music 98.8
+      - OlinUris 99.8
+      - PSL 98.1
+      - Rare 98.3
+      - Hotel 99.2
+      - Vet 99.3
        
 **April goals still in progress:**
   - Address Law Timeline Accessibility: A plugin has been identified that we think can be made accessible. The Technology Risk Assessment process was completed and a Statement of Need submitted to CIT, waiting for their review. (This is not currently a blocking issue.)
