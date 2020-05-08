@@ -1,11 +1,73 @@
-## 2020-05-14
+## General information about updates:
 
-Andy's notes about the format of the update:
+From March update, Andy's notes about the format of the update:
   - We should assume that Danianne and Simeon might not have read the agenda prior to the meeting.
   - We should therefore (and in the interest of time) lead with an “executive summary” of some sort describing our overall progress on the roadmap as we see it (whether or not we’re on 
   - It sounds like Danianne felt that the amount of content we included was helpful, and I’m thinking if we just clearly mark everything else as “detailed updates” or something and put it below the executive summary, that will address Simeon’s concerns about not getting an overall sense from us of how we’re doing.
 
 Simeon confirmed this in subsequent communications: "The thing I want is to clearly understand what is work on UWS roadmap vs. other, and thus get a sense of how well we are doing on that"
+
+## 2020-05-14
+
+**General/misc:**
+  - In April, Kevin went to 80% on USDA, 20% on UWS to deal with high-priority work on USDA for 4-6 weeks (estimated). Most of his 20% is supervising students, and his other work will shift into the future, and we are confident this will not significantly delay the ultimate project end date.
+  - Nick joined the team in April. In separate meetings, Kevin, Manolo and I oriented him to the project. He is immediately investigating Sassafrass, getting his development environment set up and acclimating to Wordpress and the theme we are using ("CULU" using Elementor).
+
+**April goals completed:**
+  - Optimize Course Reserves for better performance/ Implement new course reserves:
+      -- New API in production and all sites updated to use it:
+            --- https://catherwood.library.cornell.edu/reserve/
+            --- https://music.library.cornell.edu/course-reserves/
+            --- https://law.library.cornell.edu/current-course-reserves/
+            --- https://johnson.library.cornell.edu/reserve/
+            --- https://mannlib.cornell.edu/course-reserves
+            --- https://www.library.cornell.edu
+      -- A few (minor) post-production bugs were fixed.
+      -- Discussions took place around better linking to resources. This has been tabled for now, but may be revisited in the future.
+  - Meet with Mann & Olin stakeholders for progress update
+  - Mann & Olin Floormaps
+  - Fine Arts and Asia Floormaps
+  - Finish migrating Olin/Uris & Mann Content
+  - Begin migrating Asia content if IA is agreed upon 
+      - Currently four students are working on this until 5/20. One student started, another joined once Olin/Uris content migration was completed, and two more students who finished work on Makerspace joined the effort. (Asia's content is quite large and complex compared to other unit sites.)
+  - Compliance work - begin thinking about how we handle continuing to meet compliance, how do IT & unit stakeholders work together?
+  - Accessibility check, double-check all sites
+      -- Africana 99.3
+      -- Asia 94.5
+      -- Engineering 96.8
+      -- Fienarts 97.6
+      -- ILR 97.5
+      -- Management 98.8
+      -- Law 98.4
+      -- Annex 99.2
+      -- Mann 97.5
+      -- Math 99.4
+      -- Music 98.8
+      -- OlinUris 99.8
+      -- PSL 98.1
+      -- Rare 98.3
+      -- Hotel 99.2
+      -- Vet 99.3
+       
+**April goals still in progress:**
+  - Address Law Timeline Accessibility: A plugin has been identified that we think can be made accessible. The Technology Risk Assessment process was completed and a Statement of Need submitted to CIT, waiting for their review. (This is not currently a blocking issue.)
+  - Staff Profiles: address additional filters
+      - Tobi and Manolo are working through this.
+  - Investigate Sassafrass as a possibility to handle software availability
+      - Nick has noted that this service is not well documented. He is working with both CIT and directly with the vendor setting up appropriate account credentials and exploring functionality.
+  - Investigate options to address Newsletter - should we switch from Mailster?  Whatever is decided on, begin the development of training materials.    
+  - Continue migrating Asia Content - meet with Asia to review
+  - Rough draft on compliance workflow
+  - Printer Friendly Pages
+
+**May goals (started):**
+  - Continue work on required features for sites that are migrating to WordPress
+  - Feature Development: Equipment
+  - Feature Development: Events
+  - Feature Development: Spaces
+  - Floormaps for remaining units if time allows
+  - Review compliance workflow with Danianne and Simeon
+ 
 
 ## 2020-04-09
 
