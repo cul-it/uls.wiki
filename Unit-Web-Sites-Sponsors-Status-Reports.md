@@ -61,6 +61,7 @@ Simeon confirmed this in subsequent communications: "The thing I want is to clea
   - Printer Friendly Pages
 
 **May goals (started):**
+  - Usability testing on Law Timeline
   - Continue work on required features for sites that are migrating to WordPress
   - Feature Development: Equipment
   - Feature Development: Events
