@@ -9,6 +9,9 @@ Simeon confirmed this in subsequent communications: "The thing I want is to clea
 
 ## 2020-05-14
 
+_Executive summary:_
+
+_Detailed updates:_
 **General/misc:**
   - In April, Kevin went to 80% on USDA, 20% on UWS to deal with high-priority work on USDA for 4-6 weeks (estimated). Most of his 20% is supervising students, and his other work will shift into the future, and we are confident this will not significantly delay the ultimate project end date.
   - Nick joined the team in April. In separate meetings, Kevin, Manolo and I oriented him to the project. He is immediately investigating Sassafrass, getting his development environment set up and acclimating to Wordpress and the theme we are using ("CULU" using Elementor).
