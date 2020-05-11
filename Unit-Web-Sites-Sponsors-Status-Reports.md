@@ -34,7 +34,8 @@ _Detailed updates:_
   - Finish migrating Olin/Uris & Mann Content
   - Begin migrating Asia content if IA is agreed upon 
       - Currently four students are working on this until 5/20. One student started, another joined once Olin/Uris content migration was completed, and two more students who finished work on Makerspace joined the effort. (Asia's content is quite large and complex compared to other unit sites.)
-  - Compliance work - begin thinking about how we handle continuing to meet compliance, how do IT & unit stakeholders work together?
+  - Compliance work - begin thinking about how we handle continuing to meet compliance, how do IT & unit stakeholders work together?  Rough draft on compliance workflow complete and needs to be reviewed by Andy/Adam/Sara.  
+  - Investigate options to address Newsletter - should we switch from Mailster?  Current option is working well for ILR and should meet Mann needs as well.  Will continue with current option unless issues arise going forward.  
   - Accessibility check, double-check all sites
       - Africana 99.3
       - Asia 94.5
@@ -58,18 +59,16 @@ _Detailed updates:_
   - Staff Profiles: address additional filters
       - Tobi and Manolo are working through this.
   - Investigate Sassafrass as a possibility to handle software availability
-      - Nick has noted that this service is not well documented. He is working with both CIT and directly with the vendor setting up appropriate account credentials and exploring functionality.
-  - Investigate options to address Newsletter - should we switch from Mailster?  Whatever is decided on, begin the development of training materials.    
+      - Nick has noted that this service is not well documented. He is working with both CIT and directly with the vendor setting up appropriate account credentials and exploring functionality.  
   - Continue migrating Asia Content - meet with Asia to review
-  - Rough draft on compliance workflow
   - Printer Friendly Pages
 
 **May goals (started):**
   - Usability testing on Law Timeline
   - Continue work on required features for sites that are migrating to WordPress
-  - Feature Development: Equipment
-  - Feature Development: Events
-  - Feature Development: Spaces
+  - Feature Development: Equipment; requirements lists in the works
+  - Feature Development: Events; requirements lists in the works
+  - Feature Development: Spaces; requirements lists in the works
   - Floormaps for remaining units if time allows
   - Review compliance workflow with Danianne and Simeon
  
