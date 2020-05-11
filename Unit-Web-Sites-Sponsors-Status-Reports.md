@@ -60,7 +60,7 @@ _Detailed updates:_
       - Tobi and Manolo are working through this.
   - Investigate Sassafrass as a possibility to handle software availability
       - Nick has noted that this service is not well documented. He is working with both CIT and directly with the vendor setting up appropriate account credentials and exploring functionality.  
-  - Continue migrating Asia Content - meet with Asia to review
+  - Meet with Asia to review content
   - Printer Friendly Pages
 
 **May goals (started):**
