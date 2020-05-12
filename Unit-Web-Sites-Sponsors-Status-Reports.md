@@ -11,6 +11,8 @@ Simeon confirmed this in subsequent communications: "The thing I want is to clea
 
 _Executive summary:_
 
+We completed 10 of 15 of our goals for April, including all goals moved forward into April from March. All of the remaining goals are in progress and on pace to be completed by the end of the month. We have not identified any barriers to completing any of our other goals for May on time, so the project remains on schedule.
+
 _Detailed updates:_
 
 **General/misc:**
