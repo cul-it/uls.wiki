@@ -20,7 +20,7 @@ _Detailed updates:_
   - Staff Profiles: address additional filters
   - Investigate Sassafras as a possibility to handle software availability
       - After much back-and-forth with CIT and the vendor, we now believe this will meet all of our requirements. Jessa agreed that Olin/Uris should also use this approach, and adopt the display that Mann uses. Nick has started to adapt the display accordingly.
-  - Investigate options to address Newsletter - should we switch from Mailster?  
+  - Investigate options to address Newsletter; determined there was no need to switch from Mailster  
   - Printer Friendly Pages
       - (Manolo notes that as the remaining units are developed, more changes may be needed.)
   - Feature Development: Equipment; Feature Development: Events; Feature Development: Spaces
