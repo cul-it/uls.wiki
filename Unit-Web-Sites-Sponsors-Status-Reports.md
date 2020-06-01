@@ -25,6 +25,7 @@ _Detailed updates:_
       - (Manolo notes that as the remaining units are developed, more changes may be needed.)
   - Feature Development: Equipment; Feature Development: Events; Feature Development: Spaces
       - Met initial goal of specifying requirements, development continues in coming months. 
+  - Met with Olin stakeholder to review dev site, confirm IA, go over some feature requirements
 
 **Pre-June tasks remaining:**
   - Continue migrating Asia Content - meet with Asia to review
