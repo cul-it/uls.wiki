@@ -26,6 +26,9 @@ _Detailed updates:_
   - Feature Development: Equipment; Feature Development: Events; Feature Development: Spaces
       - Met initial goal of specifying requirements, development continues in coming months. 
   - Met with Olin stakeholder to review dev site, confirm IA, go over some feature requirements
+  - Feature Development: Equipment; requirements list completed and reviewed with dev team
+  - Feature Development: Events; requirements list completed and reviewed with dev team
+  - Feature Development: Spaces; requirements list completed and reviewed with dev team
 
 **Pre-June tasks remaining:**
   - Continue migrating Asia Content - meet with Asia to review
