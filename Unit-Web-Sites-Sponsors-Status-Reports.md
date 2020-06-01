@@ -35,7 +35,7 @@ _Detailed updates:_
 **Upcoming June tasks:**
   - Meet with Asia stakeholders for progress update
   - Feature Development: Equipment; Feature Development: Events; Feature Development: Spaces; Internal testing of Equipment, Events, and Spaces
-      - We will likely next turn to prototyping either spaces or equipment.
+      - We will likely next turn to prototyping either spaces or equipment. The approach will be for content managers to edit content on unit sites then use the "Distributor" Wordpress plugin to push this updates to a central site. Current the central site is a generic Wordpress instance, but eventually it will be the migrated main/WWW site.
   - Granular Elementor controls
       - This may have to be shifted forward in the timeline to account for Kevin's availability.
   - Address Law Timeline Accessibility
@@ -44,6 +44,7 @@ _Detailed updates:_
   - Rough draft on compliance workflow
       - A current draft is approximately 2/3 completed.
   - Feature Development: staff profiles
+      - It was decided that the same distributed content management planned for space, equipment, etc., would also apply to staff profiles, so this is a new enhancement that has been added to the timeline.
  
 
 ## 2020-05-14
