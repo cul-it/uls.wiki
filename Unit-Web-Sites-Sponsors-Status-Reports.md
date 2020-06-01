@@ -37,6 +37,7 @@ _Detailed updates:_
   
 **Upcoming June tasks:**
   - Meet with Asia stakeholders for progress update
+  - Review and finalize Mann homepage content
   - Feature Development: Equipment; Feature Development: Events; Feature Development: Spaces; Internal testing of Equipment, Events, and Spaces
       - We will likely next turn to prototyping either spaces or equipment. The approach will be for content managers to edit content on unit sites then use the "Distributor" Wordpress plugin to push this updates to a central site. Current the central site is a generic Wordpress instance, but eventually it will be the migrated main/WWW site.
   - Granular Elementor controls
