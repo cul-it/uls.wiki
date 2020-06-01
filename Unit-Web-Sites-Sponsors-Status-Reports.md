@@ -7,6 +7,45 @@ From our March 2020 meeting, Andy's notes about the format of the update:
 
 Simeon confirmed this in subsequent communications: "The thing I want is to clearly understand what is work on UWS roadmap vs. other, and thus get a sense of how well we are doing on that"
 
+## 2020-06-04
+
+_Executive summary:_
+
+_Detailed updates:_
+
+**General updates:**
+  - Kevin will be able to give 50% to UWS in June. He will likely work fairly exclusively on USDA for the first half of the month and then focus on UWS in the latter half.
+  
+**Completed in May:**
+  - Staff Profiles: address additional filters
+  - Investigate Sassafras as a possibility to handle software availability
+      - After much back-and-forth with CIT and the vendor, we now believe this will meet all of our requirements. Jessa agreed that Olin/Uris should also use this approach, and adopt the display that Mann uses. Nick has started to adapt the display accordingly.
+  - Investigate options to address Newsletter - should we switch from Mailster?  
+  - Printer Friendly Pages
+      - (Manolo notes that as the remaining units are developed, more changes may be needed.)
+
+  - Feature Development: Equipment; Feature Development: Events; Feature Development: Spaces
+      - Met initial goal of specifying requirements, development continues in coming months. 
+
+**Pre-June tasks remaining:**
+  - Continue migrating Asia Content - meet with Asia to review
+      - Students are now gone and there is still content to migrate. Kevin and Tobi are working together to find staff to continue this work.
+  - Floormaps for remaining units if time allows
+  
+**Upcoming June tasks:**
+  - Meet with Asia stakeholders for progress update
+  - Feature Development: Equipment; Feature Development: Events; Feature Development: Spaces; Internal testing of Equipment, Events, and Spaces
+      - We will likely next turn to prototyping either spaces or equipment.
+  - Granular Elementor controls
+      - This may have to be shifted forward in the timeline to account for Kevin's availability.
+  - Address Law Timeline Accessibility
+      - Shifted from a previous month in the timeline.
+  - Begin the development of training materials.    
+  - Rough draft on compliance workflow
+      - A current draft is approximately 2/3 completed.
+  - Feature Development: staff profiles
+ 
+
 ## 2020-05-14
 
 _Executive summary:_
