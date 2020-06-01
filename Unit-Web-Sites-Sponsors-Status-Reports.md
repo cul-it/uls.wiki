@@ -23,7 +23,6 @@ _Detailed updates:_
   - Investigate options to address Newsletter - should we switch from Mailster?  
   - Printer Friendly Pages
       - (Manolo notes that as the remaining units are developed, more changes may be needed.)
-
   - Feature Development: Equipment; Feature Development: Events; Feature Development: Spaces
       - Met initial goal of specifying requirements, development continues in coming months. 
 
@@ -40,7 +39,7 @@ _Detailed updates:_
       - This may have to be shifted forward in the timeline to account for Kevin's availability.
   - Address Law Timeline Accessibility
       - Shifted from a previous month in the timeline.
-  - Begin the development of training materials.    
+  - Begin development of training materials for creation and distribution of newsletters using Mailster.   
   - Rough draft on compliance workflow
       - A current draft is approximately 2/3 completed.
   - Feature Development: staff profiles
