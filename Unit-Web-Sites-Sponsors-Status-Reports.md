@@ -11,6 +11,8 @@ Simeon confirmed this in subsequent communications: "The thing I want is to clea
 
 _Executive summary:_
 
+We completed eight of our ten goals for May, including four of five goals moved forward into May from April. The two remaining goals are in progress, and it is not worrisome that one ("Continue migrating Asia Content - meet with Asia to review") has now been carried over twice: Kevin Kidwell and Tobi Hines are actively working to identify staff who can complete the work that our student workers (who are no longer available to us) were unable to finish, at which time we will schedule a meeting with stakeholders from Asia to review. One or two of our goals for June may need to be slid forward into July or beyond to account for Kevin's temporarily limited availability, but we are not concerned that this will jeopardize the overall project timeline. We have not identified any barriers to completing any of our other goals for June on time, so the project remains on schedule.
+
 _Detailed updates:_
 
 **General updates:**
