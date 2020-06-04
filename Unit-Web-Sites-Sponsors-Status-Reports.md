@@ -1,12 +1,3 @@
-## General information about updates:
-
-From our March 2020 meeting, Andy's notes about the format of the update:
-  - We should assume that Danianne and Simeon might not have read the agenda prior to the meeting.
-  - We should therefore (and in the interest of time) lead with an “executive summary” of some sort describing our overall progress on the roadmap as we see it (whether or not we’re on 
-  - It sounds like Danianne felt that the amount of content we included was helpful, and I’m thinking if we just clearly mark everything else as “detailed updates” or something and put it below the executive summary, that will address Simeon’s concerns about not getting an overall sense from us of how we’re doing.
-
-Simeon confirmed this in subsequent communications: "The thing I want is to clearly understand what is work on UWS roadmap vs. other, and thus get a sense of how well we are doing on that"
-
 ## 2020-06-04
 
 _Executive summary:_
