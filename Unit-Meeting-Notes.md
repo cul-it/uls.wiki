@@ -4,11 +4,15 @@
 * Show staff feeds on to pages around collections
 * Which staff need to be in the staff profiles?  Do tech services staff need to a part of the staff directory?
 * Review content on Student Employment page - is that all still accurate?  Is all that information needed or just link out to SES?
-* Info on contact page - all accurate?  Duplication of info at the beginning
+* Info on contact page - all accurate?  Duplication of info at the beginning - individual person info becomes staff profiles
 * Need content for top nav landing pages
 * News & Events - seems to be all events, is there any reason to call it News?
 * College Logo - rather CUL logo?  Or not have one?  
-
+* Country pages - standardize content across site and include same information for each country
+* Books post type - Paper copy should just be call number that links to catalog and notes about location/circulation policy are in catalog
+* Subject guides - routledge handbooks added as Books in new site
+* Resources info architecture - change to Databases, Subject Guides, Books, Book Chapters, Other Resources
+* Broken links
 
 ## 8/15/19 - Engineering
 
