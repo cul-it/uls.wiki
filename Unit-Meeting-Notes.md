@@ -1,3 +1,15 @@
+## 6/30/20 - Asia
+* Review navigation
+* Show country pages and feeds
+* Show staff feeds on to pages around collections
+* Which staff need to be in the staff profiles?  Do tech services staff need to a part of the staff directory?
+* Review content on Student Employment page - is that all still accurate?  Is all that information needed or just link out to SES?
+* Info on contact page - all accurate?  Duplication of info at the beginning
+* Need content for top nav landing pages
+* News & Events - seems to be all events, is there any reason to call it News?
+* College Logo - rather CUL logo?  Or not have one?  
+
+
 ## 8/15/19 - Engineering
 
 * Potential to add the exhibits as a blog post, possibly an html page
