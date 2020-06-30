@@ -1,18 +1,30 @@
 ## 6/30/20 - Asia
 * Review navigation
+  Not seeing a contact us in the top level nav; usability testing scrolled to the bottom; consistent with the staff profiles
 * Show country pages and feeds
+  Brunei and Burma (is that an error on our end with the tagging?)  
+  change Subject filter to Heading.  
 * Show staff feeds on to pages around collections
 * Which staff need to be in the staff profiles?  Do tech services staff need to a part of the staff directory?
+  Jeff will take back to the group to ask; used to be housed in Kroch/Asia.  There will be some that might like to stay.  End of July, Jeff will respond.   
 * Review content on Student Employment page - is that all still accurate?  Is all that information needed or just link out to SES?
+  Jeff will review and will rewrite the content.
 * Info on contact page - all accurate?  Duplication of info at the beginning - individual person info becomes staff profiles
+  Can we leave Contact Us and take it to the Staff Profiles page; rename Staff Profiles to Staff Directory; make sure that languages can be added to the staff profiles  
 * Need content for top nav landing pages
 * News & Events - seems to be all events, is there any reason to call it News?
-* College Logo - rather CUL logo?  Or not have one?  
+  Highlighting news - how frequently will this be updated?  Could be treated as a feature box on the homepage.  
+* College Logo - rather CUL logo?  Or not have one? 
+   Perhaps the Dept of Asia Studies? Maybe just disable so no logo appears.  
 * Country pages - standardize content across site and include same information for each country
+  south asia or east asia used the same content templates; can disable the content or the clickability of the flag for particular collections if those collection areas; 
 * Books post type - Paper copy should just be call number that links to catalog and notes about location/circulation policy are in catalog
 * Subject guides - routledge handbooks added as Books in new site
 * Resources info architecture - change to Databases, Subject Guides, Books, Book Chapters, Other Resources
 * Broken links
+  Will send Jeff the link of the broken links in the subject guides section.  Mostly East Asia.
+  
+  people like to dive in to a particular country - question of how to take care of general asia as an option for viewing.  
 
 ## 8/15/19 - Engineering
 
