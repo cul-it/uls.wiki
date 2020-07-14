@@ -1,17 +1,18 @@
 ## 2020-07-14
 
 _Executive Summary:_
+
 We completed 3 of 14 tasks with progress made on 8 tasks and 3 tasks moved ahead in the roadmap to future milestones. The schedule has slipped a little due to outages that include vacations, illness and family care. Also both Nick and Kevin were pulled off the project to work on FOLIO and USDA respectively. The team is not alarmed yet and feels they can recover in the coming months, and we will be discussing strategies for protecting our ultimate deadline.v
 
 _Detailed updates:_
 
-*Completed in June:*
+**Completed in June:**
   - Continue migrating Asia Content - meet with Asia to review
       - Met with stakeholders to review migrated and reorganized content, which was received well. Jeff needs to fix broken links, and he has been updating a lot of content, so we will be giving him a deadline after which we will not migrate changes. We will meet with Asia again at the end of August.
   - Floormaps for remaining units if time allows
       - All units that previously had floor maps now have them. Fine Arts has a floor plan mocked up but not yet in Wordpress. 
   
-*Progress made on:*
+**Progress made on:**
   - Feature Development: Equipment
       - Manolo is working on wireframes.
   - Feature Development: Events
@@ -26,7 +27,7 @@ _Detailed updates:_
       - Based on initial feedback, another revision has been completed and distributed to the team for feedback. Darcy has also been sent a copy.
   - Feature Development: staff profiles
 
-*Moved ahead on roadmap:*
+**Moved ahead on roadmap:**
   - Granular Elementor controls
       - This is something that in past months we assumed would likely need to be pushed ahead because of Kevin's availability.
   - Review compliance workflow with Danianne and Simeon
