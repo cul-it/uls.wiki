@@ -36,11 +36,12 @@ _Detailed updates:_
   
 Kevin says that he should be able to put more time on UWS after a 7/22 USDA partners meeting.
 
-**July goals:**
+**July/August goals:**
   - (continue) Feature Development: Equipment
   - (continue) Feature Development: Events
   - (continue) Feature Development: Spaces
   - Internal testing of Equipment, Events, and Spaces
+  - Address Law Timeline Accessibility
   - Granular Elementor controls
   - Meet with Mann, Olin, and Asia stakeholders for progress update
   
