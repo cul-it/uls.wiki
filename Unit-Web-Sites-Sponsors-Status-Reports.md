@@ -22,7 +22,7 @@ _Detailed updates:_
   - Internal testing of Equipment, Events, and Spaces
   - Address Law Timeline Accessibility
   - Begin development of training materials for creation and distribution of newsletters using Mailster
-      - Sara notes that this is not pressing as of July.
+      
   - Rough draft on compliance workflow
       - Based on initial feedback, another revision has been completed and distributed to the team for feedback. Darcy has also been sent a copy.
   - Feature Development: staff profiles
@@ -31,7 +31,19 @@ _Detailed updates:_
   - Granular Elementor controls
       - This is something that in past months we assumed would likely need to be pushed ahead because of Kevin's availability.
   - Review compliance workflow with Danianne and Simeon
-      
+  - Training session for all unit stakeholders - review most common mistakes and how to fix
+      - Sara notes that this is not pressing as of July.
+  
+Kevin says that he should be able to put more time on UWS after a 7/22 USDA partners meeting.
+
+*July goals:*
+  - (continue) Feature Development: Equipment
+  - (continue) Feature Development: Events
+  - (continue) Feature Development: Spaces
+  - Internal testing of Equipment, Events, and Spaces
+  - Granular Elementor controls
+  - Meet with Mann, Olin, and Asia stakeholders for progress update
+  
   
 ## 2020-06-04
 
