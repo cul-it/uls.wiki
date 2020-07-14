@@ -19,8 +19,6 @@ _Detailed updates:_
       - Nick continues gathering requirements and there are still significant unknowns.
   - Feature Development: Spaces
       - Nick is focusing on this for now as there are more robust requirements. Tobi has met with Wendy to iron out Olin/Uris requirements, room naming, etc.g
-  - Internal testing of Equipment, Events, and Spaces
-  - Address Law Timeline Accessibility
   - Begin development of training materials for creation and distribution of newsletters using Mailster
       
   - Rough draft on compliance workflow
@@ -33,6 +31,8 @@ _Detailed updates:_
   - Review compliance workflow with Danianne and Simeon
   - Training session for all unit stakeholders - review most common mistakes and how to fix
       - Sara notes that this is not pressing as of July.
+  - Internal testing of Equipment, Events, and Spaces
+  - Address Law Timeline Accessibility
   
 Kevin says that he should be able to put more time on UWS after a 7/22 USDA partners meeting.
 
