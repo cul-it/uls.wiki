@@ -2,7 +2,7 @@
 
 _Executive Summary:_
 
-We completed 3 of 14 tasks with progress made on 8 tasks and 3 tasks moved ahead in the roadmap to future milestones. The schedule has slipped a little due to outages that include vacations, illness and family care. Also both Nick and Kevin were pulled off the project to work on FOLIO and USDA respectively. The team is not alarmed yet and feels they can recover in the coming months, and we will be discussing strategies for protecting our ultimate deadline.v
+We completed 2 of 13 tasks with progress made on 6 tasks and 5 tasks moved ahead in the roadmap to future milestones. The schedule has slipped a little due to outages that include vacations, illness and family care. Also both Nick and Kevin were pulled off the project to work on FOLIO and USDA respectively. The team is not alarmed yet and feels they can recover in the coming months, and we will be discussing strategies for protecting our ultimate deadline.v
 
 _Detailed updates:_
 
