@@ -1,3 +1,17 @@
+## 8/6/20 - Olin
+* Review Information Architecture
+* Resources and Use the Library landing pages will need content
+* Spaces discussion - how we plan to display, features we plan to add, etc.
+* Events - overview on how events are added
+* Forms - such as locker/carrel requests - will be moved to qualtrics.  Can we combine some of these forms into one?
+* Olin Media Classroom - seems like a misnomer
+* Departments & Staff display
+* Link to Research Guides from the Resources tab?
+* Who should be the contact on the Outreach page other than Heather?
+* Home page content?
+* Laptop loans and availability on homepage?
+* Social media - is it just twitter?
+
 ## 6/30/20 - Asia
 * Review navigation
   Not seeing a contact us in the top level nav; usability testing scrolled to the bottom; consistent with the staff profiles
