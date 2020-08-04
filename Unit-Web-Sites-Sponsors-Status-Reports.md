@@ -1,3 +1,65 @@
+## 2020-08-04
+
+_Executive Summary:_
+
+In July, 4 of 9 tasks were completed, and progress was made on 5 tasks. As we look at the current state of the roadmap and consider a few anticipated disruptions, we are now concerned that the original deadline is at risk. The factors involved are:
+  - There has been greater than expected complexity with feature development around equipment, events and spaces. Nothing is currently blocking, but the scope of the work is greater than initially expected.
+  - Nick's time will be less on the project as he is being pulled to work on LibCal seat reservations.
+  - We anticipate disruptions around the semester start as developers respond to changing services and Sara, Andy, and Tobi have said their time on the project may go down to zero for a bit as they deal with beginning of semester planning.
+  
+We will continue the work in front of us, managing scope as we go, but finishing later if needed. Given that we are planning to implement FOLIO next Summer and people will be working on that starting early in 2021, this may mean that implementation work on the main site will have to be postponed until later in 2021. However, in the meantime, planning, usability testing, etc. can take place, and Darcy is already starting to plan for this.
+
+_Detailed Updates:_
+
+**Completed in July:**
+  - Address Law Timeline Accessibility
+      - Sabrina at Law is currently reviewing the timeline functionality. The project team will do an initial usability review and elevate it to the usability committee if we think it is necessary.
+  - Meet with Mann, Olin, and Asia stakeholders for progress update
+  - Rough draft on compliance workflow
+      - Kevin made significant updates and Darcy joined the group to discuss the document, provide feedback and plan for how this will ultimately be implemented. With further revisions, we think this can be in a state to present to the sponsors later in August.
+  - Granular Elementor controls
+      - Kevin has identified a plugin he can modify to enable the role editing needed. He will continue to explore this in August.
+
+**Progress made on:**
+  - Feature Development: Equipment
+      - Developers continue to work through scope and requirements. A group is meeting this week to discuss questions around use of LibCal and Voyager. There are also questions of the priority of this in the event that we do not loan physical items in the Fall. Perhaps this can help us mitigate our schedule slippage.
+  - Feature Development: Events
+      - Also continuing to work through scope and requirements, particularly around the use of various data sources (LibCal, CU Events and Localist). Stakeholders will review Nick's work this week.
+  - Feature Development: Spaces
+      - Manolo has created and demo'd wireframes of display and filtering options. Currently awaiting stakeholder review.
+  - Feature Development: staff profiles
+      - In a release planned for later this week, Manolo will have significant updates including the use of the Distributor plugin to populate content automatically across sites. 
+  - Begin development of training materials for creation and distribution of newsletters using Mailster
+      - This task is mostly complete and can be closed out once Mann is up and running.
+
+**Other updates:**
+
+Plugins renewing:
+  - WP-RSS: 
+      - SoN approved 2020-08-03
+      - funding approved 2020-07-24
+      - Meredith notified 2020-08-03 
+  - FacetWP:
+      - SoN: Phil, 2020-08-03: "They’re making us do a web accessibility review of FacetWP, which is underway."
+      - funding approved 2020-07-31
+      - Meredith notified 2020-08-03
+We had initial discussions about planning for work on the main site. Darcy is already thinking about creating one or more stakeholder groups to do begin planning, no development work would be done during this initial phase, which could happen this Fall.
+      
+**Changes to roadmap:**
+
+The roadmap was updated to move ahead "Internal testing of Equipment, Events, and Spaces" and to extend tasks for equipment, events and spaces ahead two months more. "Training session for all unit stakeholders - review most common mistakes and how to fix" was also moved ahead, but it is thought that this change does not impact the deadline.
+
+**August goals:**
+  - (continue) Feature Development: Equipment
+  - (continue) Feature Development: Events
+  - (continue) Feature Development: Spaces
+  - (continue) Feature Development: staff profiles
+  - (continue) Begin development of training materials for creation and distribution of newsletters using Mailster
+  - Granular Elementor controls
+  - Meet with Mann, Olin, and Asia stakeholders for progress update
+  - Usability testing on Law Timeline
+  - Review compliance workflow with Danianne and Simeon
+
 ## 2020-07-14
 
 _Executive Summary:_
