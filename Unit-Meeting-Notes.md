@@ -2,6 +2,7 @@
 * Review Information Architecture
 * Resources and Use the Library landing pages will need content
 * Spaces discussion - how we plan to display, features we plan to add, etc.
+* Floor map progress - how this will look and what we will need from them
 * Events - overview on how events are added
 * Forms - such as locker/carrel requests - will be moved to qualtrics.  Can we combine some of these forms into one?
 * Olin Media Classroom - seems like a misnomer
