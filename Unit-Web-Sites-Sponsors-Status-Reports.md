@@ -4,9 +4,10 @@ _Executive Summary:_
 
 In July, 4 of 9 tasks were completed, and progress was made on 5 tasks. As we look at the current state of the roadmap and consider a few anticipated disruptions, we are now concerned that the original deadline is at risk. The factors involved are:
   - There has been greater than expected complexity with feature development around equipment, events and spaces. Nothing is currently blocking, but the scope of the work is greater than initially expected.
+  - Sara, Melissa, & Andy's time was pulled in July to finish the updates to the main CUL site around remote teaching/learning/research.
   - Nick's time will be less on the project as he is being pulled to work on LibCal seat reservations.
   - We anticipate disruptions around the semester start as developers respond to changing services and Sara, Andy, and Tobi have said their time on the project may go down to zero for a bit as they deal with beginning of semester planning.
-  
+
 We will continue the work in front of us, managing scope as we go, but finishing later if needed. Given that we are planning to implement FOLIO next Summer and people will be working on that starting early in 2021, this may mean that implementation work on the main site will have to be postponed until later in 2021. However, in the meantime, planning, usability testing, etc. can take place, and Darcy is already starting to plan for this.
 
 _Detailed Updates:_
