@@ -1,85 +1,86 @@
+## General Plugin Information
 
-## Advanced Custom Fields PRO
+### Advanced Custom Fields PRO
 Customize WordPress with powerful, professional and intuitive fields.
 https://www.advancedcustomfields.com/
 
 ***
 
-## Akismet Anti-Spam
+### Akismet Anti-Spam
 Used by millions, Akismet is quite possibly the best way in the world to protect your blog from spam. It keeps your site protected even while you sleep. To get started: activate the Akismet plugin and then go to your Akismet Settings page to set up your API key.
 https://akismet.com/
 
 ***
 	
-## Ares
+### Ares
 The Ares plugin for Wordpress displays course reserves data from locally maintained Web Services that query the Ares reserves system. The code is based on a Drupal module created in May 2010 by Adam Smith which was in turn based on an interface approach used at Mann Library.
 https://github.com/cul-it/ares_wordpress
-By Adam Smith
+By Adam Smith (Kevin now maintains)
 
 ***
 
-## Better Font Awesome
+### Better Font Awesome
 Better Font Awesome allows you to automatically integrate the latest available version of Font Awesome into your WordPress project, along with accompanying CSS, shortcodes, and TinyMCE icon shortcode generator.
 https://wordpress.org/plugins/better-font-awesome/
 ***
 
-## Custom Loop Widget
+### Custom Loop Widget
 Create a widget in Elementor for selecting Custom Post Loops for various unit Custom Post Types. Each unit has different fields and ways to display these post types and this plugin brings them all into a central location and creates a drag-and-drop widget in Elementor with a dropdown to select the loop needed.
 https://github.com/cul-it/wp-custom-loop-widget
 By Kevin Kidwell
 ***
 
-## Elementor
+### Elementor
 The most advanced frontend drag & drop page builder. Create high-end, pixel perfect websites at record speeds. Any theme, any page, any design
 https://elementor.com
 
 ***
 
-## Elementor Pro
+### Elementor Pro
 Elementor Pro brings a whole new design experience to WordPress. Customize your entire theme: header, footer, single post, archive and 404 page, all with one page builder.
 https://elementor.com
 
 ***
 
-## Google Analytics Dashboard for WP (GADWP)
+### Google Analytics Dashboard for WP (GADWP)
 Displays Google Analytics Reports and Real-Time Statistics in your Dashboard. Automatically inserts the tracking code in every page of your website.
 https://exactmetrics.com/
 
 ***
 
-## Kirki Toolkit
+### Kirki Toolkit
 The ultimate WordPress Customizer Toolkit
 http://aristath.github.io/kirki
 
 ***
 
-## LibCal Hours
+### LibCal Hours
 Library Hours and Status from LibCal for WordPress License: GPLv2 or later License URI: http://www.gnu.org/licenses/gpl-2.0.html Display open/closed status and the closing time if open or next open time if closed for any given Library or a department within a library from LibCal in your WordPress site using shortcodes.
 https://github.com/cul-it/wp-libcal-hours
 By Tahir Poduska
 
 ***
 
-## WP-CFM
+### WP-CFM
 WordPress Configuration Management
 https://forumone.github.io/wp-cfm/
 
 ***
 
-## WordPress Ultimate CSV Importer Pro
+### WordPress Ultimate CSV Importer Pro
 Ultimate CSV Importer is an import tool that helps to build a WordPress site at the drop of a hat by importing Post, Page, Custom Post, Comments, WordPress Custom Fields & CustomPress fields, Reviews of WP Customer Reviews and SEO fields of All in One SEO. The plugin supports import of all Custom Post Types.
 https://www.smackcoders.com/wp-ultimate-csv-importer-pro.html?utm_source=web&utm_campaign=readme&utm_medium=wp_org
 
 ***
 
-## WP Mail SMTP
+### WP Mail SMTP
 https://wpforms.com/
 Added WP SMTP Mail plugin to the upstream and described how to configure it here:
 https://github.com/cul-it/ci-jenkins-pantheon-wordpress/blob/master/README.md
 
 ***
 
-## WP RSS Aggregator
+### WP RSS Aggregator
 Process for selecting New Books URL:
 
 Navigate to https://newcatalog.library.cornell.edu
@@ -89,5 +90,50 @@ Select "Since last month" in the Date Acquired filters
 On that results page, click on the RSS Feed icon directly above the search results.
 Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress instance
 
+## Purchasing Plugins (2020/Covid procedures)
 
+### Process:
+  - use account: "L85" (Description: "CUL-IT General")
+  - business purpose: Plugins enabling critical functionality on multiple library websites.
+  - no confidential or restricted data
+  - A TRA is needed for new ones, or the purchase will be stopped. Phil (or Paul Owens) has to submit these for me.
+  - existing plugins all have TRAs on file
+  - A statement of need is also needed for each or the purchase will be stopped. Phil submits to CIT and they review in a regular meeting. Like TRA, Phil will let me know when this is OK'd so I can move ahead with purchase.
+    - Phil sent me an example, and in the journal below, I have the timeline text I wrote. Phil advises that it is good to tie it to current organizational priorities like accessbility.
+  - Per Ken's message below, any discretionary spending request now has to come with my approval and then get approved by Gerald. I have put a copy of Ken's spreadsheet in our box folder at: https://cornell.app.box.com/file/659286135596 Procedure should be:
+      1) Enter information in spreadsheet
+      2) Slack or email me to check that I understand and can advocate
+      3) On a Thursday afternoon I will take a copy and forward to Michelle
+      4) Get approvals back from Gerald the following Monday, follow up with Meredith once TRA/SoN are in place.
+
+### Subscriptions:
+  - 2020-12-19: Advanced Custom Fields Pro ($249/yr)
+  - 2020-12-19: Elementor Pro ($149.25/yr)
+  - 2020-07-01: FacetWP ($199.20/yr)
+  - 2020-07-01: WP RSS Aggregator ($159.20/yr)
+  - 2021-07-01: Smart Draw ($99 every 2 years)
+  - 2021-05-19: WP Timeline plugin ($25/yr)
+  
+### Flat fee (no renewals)
+  - Draw Attention (Flat rate, no renewal fee)
+  - Ultimate CSV Import/Export (Flat rate, no renewal fee)
+  - Mailster (Flat rate, no renewal fee)
+  - Relevanssi ($349 flat rate)
+
+    
+### Statements of need:
+  *Timeline plugin:*
+  Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. There is a need for a timeline view of some of the content on these sites, but many Wordpress plugins do not comply with the accessibility standards of University Policy 5.12 and cannot be made to comply without also incurring significant development and maintenance costs for the library.
+
+  Solution: Staff have identified the WP Timeline plugin (https://codecanyon.net/item/wp-timeline-responsive-vertical-and-horizontal-timeline-plugin/17664690) as a low cost (currently $32.50/year) plugin that will likely fit our needs and fully comply with University Policy 5.12.
+
+  *FacetWP:*
+  Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. On these sites, there is need for the ability to have more control over the display of resources on the site, such as advanced filtering and sorting options for searches of site content.
+
+  Solution: Staff have identified the FacetWP plugin (https://facetwp.com/) as a low cost solution that fits our needs.
+  
+  *RSS Aggregator:*
+  Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. There is a need for a flexible and configurable RSS aggregator for the site to enable critical functionality, such as retrieving new books from the library catalogue, syndicating content across these sites, etc.
+
+  Solution: Staff have identified the WP RSS Aggregator plugin (https://www.wprssaggregator.com/) as a low cost solution that fits our needs.
 
