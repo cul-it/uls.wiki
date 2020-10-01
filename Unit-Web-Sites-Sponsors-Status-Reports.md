@@ -10,7 +10,7 @@ We continued to make progress on five tasks that span multiple milestones, marki
   - Feature Development: staff profiles
   - Granular Elementor controls
 
-Meetings were held with Asia, Olin, and Mann stakeholders. The task for developing Mailster training materials was moved to October, and have paused work for the foreseeable future on the following two tasks:
+Meetings were held with Asia, Olin, and Mann stakeholders. The task for developing Mailster training materials was moved to October, and we have paused work for the foreseeable future on the following two tasks:
   - Usability testing on Law Timeline: This proved too difficult to do remotely and will be planned for a future on-site date.
   - Feature Development: Spaces: currently, there are too many unknowns about the future direction of spaces for us to move ahead with development.
   
@@ -19,7 +19,7 @@ Four tasks scheduled for completion in September are still in progress, with fur
 Outstanding issues and concerns:
   - Stakeholders have a new high-priority reactivation goal that will take time away from UWS: quiet study and research by appointment. Similar to what happened with Quiet Study, it was the top priority for roughly two weeks.  Research by Appt (essentially appt’s to browse the stacks) will launch in some form the week of 10/5.  Rare and distinctive collections at select locations will be offering this service soon as well, timeline for those is TBD. 
   - We are somewhat hampered by the changing requirements, particularly around spaces and equipment, and to some extent events, as rapidly evolving reactivations plans are put into place.
-  - Asia specific: At the time of the meeting, it seemed that Asia staff had not yet had time to review the development site and did not have feedback.
+  - Asia specific: At the time of the meeting in September, it seemed that Asia staff had not yet had time to review the development site and did not have feedback.
   
 _Detailed Updates:_
 
