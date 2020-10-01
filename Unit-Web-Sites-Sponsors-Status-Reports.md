@@ -1,3 +1,63 @@
+## 2020-10-01
+
+_Executive Summary:_
+
+We continued to make progress on five tasks that span multiple milestones, marking them as finished in the past months and extending them into the future now that we have a better sense of their scope:
+
+  - Feature Development: Equipment
+  - Feature Development: Events
+  - Feature Development: Spaces
+  - Feature Development: staff profiles
+  - Granular Elementor controls
+
+Meetings were held with Asia, Olin, and Mann stakeholders. The task for developing Mailster training materials was moved to October, and have paused work for the foreseeable future on the following two tasks:
+  - Usability testing on Law Timeline: This proved too difficult to do remotely and will be planned for a future on-site date.
+  - Feature Development: Spaces: currently, there are too many unknowns about the future direction of spaces for us to move ahead with development.
+  
+Four tasks scheduled for completion in September are still in progress, with further updates below.
+
+Outstanding issues and concerns:
+  - Stakeholders have a new high-priority reactivation goal that will take time away from UWS: quiet study and research by appointment. Similar to what happened with Quiet Study, it was the top priority for roughly two weeks.  Research by Appt (essentially appt’s to browse the stacks) will launch in some form the week of 10/5.  Rare and distinctive collections at select locations will be offering this service soon as well, timeline for those is TBD. 
+  - We are somewhat hampered by the changing requirements, particularly around spaces and equipment, and to some extent events, as rapidly evolving reactivations plans are put into place.
+  - Asia specific: At the time of the meeting, it seemed that Asia staff had not yet had time to review the development site and did not have feedback.
+  
+_Detailed Updates:_
+
+**Completed at end of September:**
+   - Meet with Asia stakeholders: Productive overall, there is clean up work and content that Asia staff need to put together; still a decent amount of work on their part.
+   - Meet with Olin stakeholders:  Met with Jessa in August for Olin/Uris and will circle back to her when there is something to show around upcoming feature development.
+   - Tobi: "The Mann stakeholder is happy."
+   - Minor updates were made to the recommended book pages on the Math site.
+   
+**Progress made on:**
+  - Feature Development: Spaces: Nick, Melissa, Kevin, Manolo and Jim were all involved to some extent in recent service reactivations, including many around spaces and seat reservations.
+  - Feature Development: Equipment: Laptops will be made available in early October at Uris. All is done from Tom and Tobi's perpective, just waiting for OKU to reactivate on their website. All laptops are in Libcal currently. New laptops are coming in, and we need to prioritize these over other equipment. Other equipment availability TBD by Sara, and should just be a matter of turning them back on in Libcal.
+  - Feature Development: Events: Nick and stakeholders agreed on data sources and management of events. Staff will enter events in Libcal only, which will be automatically fed to Localist and then fed into the unit sites automatically where they can be de-duplicated and published.
+  - Feature Development: staff profiles: Continued development of displaying profiles and custom filters in Vue app as well as testing Wordpress Distributor plugin for publishing content across multiple sites.
+  - Usability testing on Law Timeline: Sabrina is still looking at it, Sara will check in with her.
+  - Review compliance workflow with Danianne and Simeon: Sara will send a follow-up email to Darcy.
+  - Granular Elementor controls: The support ticket Kevin filed with the vendor still hasn't even been approved after a month, so he is looking at different approaches. One alternative is the "widget manager" plugin, that he is now customizing, and Manolo and Nick are testing.
+  - Continued work on Custom Loop Elementor Widget: Kevin is still working on it, but it is mostly maintenance at this point. When ready, he will need to add in loops for sites that aren't live yet.
+   
+**New/Misc:**
+  - For Math site, Henrik wants a new books feed similar to what is on PSL. Jim and Frances are working with Henrik and will hand off to Kevin when ready. Henrik wants to filter out computer science materials (multiple call number ranges), which is tricky. 
+  - The Mann hours display has been updated to focus on things that are open, instead of also listing what is closed (many). The hours plugin was also heavily refactored.
+  - September CULU accessibility review: 99.9% SiteImprove score.
+  
+**October Goals:*
+  - Feature Development: Equipment
+  - Feature Development: Events
+  - Feature Development: Spaces
+  - Feature Development: staff profiles
+  - Granular Elementor controls
+  - Usability testing of Equipment, Events, and Spaces
+  - Internal testing of Equipment, Events, and Spaces
+  - Meet with Mann, Olin, and Asia stakeholders for progress update
+  - Training session for all unit stakeholders - review most common mistakes and how to fix
+  - News feeds into sites
+  - Begin development of training materials for creation and distribution of newsletters using Mailster
+  - Review compliance workflow with Danianne and SimeonContinued work on Custom Loop Elementor Widget
+
 ## 2020-08-04
 
 _Executive Summary:_
