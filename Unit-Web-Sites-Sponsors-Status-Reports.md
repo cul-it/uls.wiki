@@ -44,7 +44,7 @@ _Detailed Updates:_
   - For Math site, Henrik wants a new books feed similar to what is on PSL. Jim and Frances are working with Henrik and will hand off to Kevin when ready. Henrik wants to filter out computer science materials (multiple call number ranges), which is tricky. 
   - The Mann hours display has been updated to focus on things that are open, instead of also listing what is closed (many). The hours plugin was also heavily refactored.
 
-**October Goals:*
+**October Goals:**
   - Feature Development: Equipment
   - Feature Development: Events
   - Feature Development: Spaces
