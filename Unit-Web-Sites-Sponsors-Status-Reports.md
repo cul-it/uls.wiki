@@ -41,7 +41,7 @@ _Detailed Updates:_
   - Continued work on Custom Loop Elementor Widget: Kevin is still working on it, but it is mostly maintenance at this point. When ready, he will need to add in loops for sites that aren't live yet.
    
 **New/Misc.:**
-- For Math site, Henrik wants a new books feed similar to what is on PSL. Jim and Frances are working with Henrik and will hand off to Kevin when ready. Henrik wants to filter out computer science materials (multiple call number ranges), which is tricky. 
+  - For Math site, Henrik wants a new books feed similar to what is on PSL. Jim and Frances are working with Henrik and will hand off to Kevin when ready. Henrik wants to filter out computer science materials (multiple call number ranges), which is tricky. 
   - The Mann hours display has been updated to focus on things that are open, instead of also listing what is closed (many). The hours plugin was also heavily refactored.
 
 **October Goals:*
