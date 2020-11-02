@@ -2,9 +2,9 @@
 
 _Executive Summary:_
 
-In October, we completed four tasks, with three still in progress, and the future timeline was adjusted to move five tasks ahead. (These are detailed below.) There were fewer pandemic related distractions this month, although a few competing projects (FOLIO's Bug Fest week in particular) took effort away from unit web sites.
+In October, we completed four tasks, with three still in progress, and the future timeline was adjusted to move five tasks ahead. (These are detailed below.) There were fewer pandemic related distractions this month, although a few competing projects (FOLIO's Bug Fest week in particular) took some effort away from unit web sites.
 
-Overall, we are highly confident that Asia can go live in January 2021 (meaning before the beginning of the Spring semester). Although it is still possible that Mann and Olin/Uris could go live in January, a more likely timeframe would be February or March, depending mainly on the following factors:
+Overall, we are very confident that Asia can go live in January 2021 (meaning before the beginning of the Spring semester). Although it is still possible that Mann and Olin/Uris could go live in January, a more likely timeframe would be February or March, depending mainly on the following factors:
   - the effort around changing pandemic policies, particularly concerning spaces and equipment, and
   - whether we think we could go live with features that are not fully implemented and keep enhancing the sites afterward. (An example might be initially just linking out to a LibCal feature and afterward working on a more direct integration with our sites.)
 
@@ -14,16 +14,16 @@ _Detailed Updates:_
 
 **Completed at end of October:**
 
-Meeting with Asia stakholders:
+Meeting with Asia stakeholders:
   - We met again with Asia stakeholders and reviewed outstanding tasks. A lot of work has been done, and we feel we are comfortably on schedule with their site. Jeff and Emily are taking the lead on decisions and have given other stakeholders until the end of November to provide feedback. New feature enhancements around events were requested, and we will wait to implement those until after launch. We will be meeting with them again later in November.
 
-Continued work on Custom Loop Elementor Widget
+Continued work on Custom Loop Elementor Widget:
   - Initial work is completed, with only ongoing maintenance needed as we develop the sites more.
  
 Granular Elementor controls:
   - Kevin implemented a plugin, Manolo has reviewed it, so it is done and ready to be pushed out.     
 
-Feature Development: staff profiles
+Feature Development: staff profiles:
   - Nick and Manolo have been making good progress on the staff profiles, scaffolding a Vue app, creating components for staff profile views as well as filtering based on multiple facets. They will have a demo soon.
   - This work spans multiple months, but we accomplished what we hoped to in October.
   
