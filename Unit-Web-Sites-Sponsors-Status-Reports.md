@@ -1,3 +1,84 @@
+## 2020-11-02
+
+_Executive Summary:_
+
+In October, we completed four tasks, with three still in progress. The future timeline was adjusted to move five tasks ahead. (These are detailed below.) There were fewer pandemic related distractions this month, although a few competing projects (FOLIO's Bug Fest week in particular) took effort away from unit web sites.
+
+Overall, we are highly confident that Asia can go live in January 2021 (meaning before the beginning of the Spring semester). Although it is still possible that Mann and Olin/Uris could go live in January, a more likely timeframe would be February or March, depending mainly on the following factors:
+  - the effort around changing pandemic policies, particularly concerning spaces and equipment, and
+  - whether we think we could go live with features that are not fully implemented and keep enhancing the sites afterward. (An example might be initially just linking out to a LibCal feature and afterward working on a more direct integration with our sites.)
+As you can see, regardless of when we go live with the sites, we anticipate expending continued effort on the project well into 2021. We also discussed prioritizing work on spaces over equipment.
+
+_Detailed Updates:_
+
+**Completed at end of October:**
+
+Meeting with Asia stakholders:
+  - Met again with Asia stakeholders and reviewed outstanding tasks. A lot of work has been done, and we feel we are comfortably on schedule with their site. Jeff and Emily are taking the lead on decision and have given other stakeholders until the end of November to provide feedback. New feature enhancements around events were requested and we will wait to implement those until after launch. We will be meeting with them again later in November.
+
+Continued work on Custom Loop Elementor Widget
+  - Initial work is completed, just ongoing maintenance needed as we develop the sites more.
+ 
+Granular Elementor controls:
+  - Kevin implemented a plugin, Manolo has reviewed it, so it is done and ready to be pushed out.     
+
+Usability testing on Law Timeline:
+  - This is on hold, and they may not have even looked at it yet.
+
+Feature Development: staff profiles
+  - Nick and Manolo have been making good progress on the staff profiles, scaffolding a Vue app, creating components for staff profile views as well as filtering based on multiple facets. They will have a demo soon.
+  - This work spans multiple months, but we accomplished what we hoped to in October.
+  
+  
+**Still in progress:**
+
+Review compliance workflow with Danianne and Simeon:
+  - Sara's to-do item: will reach out to Darcy to make sure she has fully reviewed it, and then it should be ready to be shared with Danianne and Simeon.
+
+Begin development of training materials for creation and distribution of newsletters using Mailster
+  - Kevin will meet with Mann and O/U stakeholders
+
+Feature Development: Events
+  - Requirements and data sources are known.
+  - Manolo will begin working on wireframes. The events display will be based on Mann's current approach.
+  - Nick created a script to export data from LibCal to Localist, which is almost completed.
+  - Tobi will arrange a meeting with stakeholders to go over the workflow.
+ 
+**Misc:**
+  - Unit pages on WWW:
+      -- Melissa emailed the unit stakeholders listserv to let them know about taking down the unit library web pages that are linked from the main site Libraries list (for example, Olin Library). 
+      -- Only person waiting for is Jeff, all others gave OK and most were happy about it actually.
+      -- This will really help with maintenance and duplication of content, especially around covid-related alerts.
+  - Floormaps training: will do at the same time as general training session mentioned above.
+  - Manolo incorportated the hours display into CULU theme
+  - Jim created a new custom upstream and Manolo updated all sites with it.  
+
+**Changes to roadmap:**
+  - Added to November: Meeting with Asia stakeholders
+  - Moved ahead one month:
+      -- Usability testing of Equipment, Events, and Spaces
+      -- Internal testing of Equipment, Events, and Spaces
+      -- Floormaps training - stakeholders can build out features like photos and links
+      -- Training session for all unit stakeholders - review most common mistakes and how to fix
+      -- News feeds into sites
+
+The updated roadmap can be seen at: https://cornell.box.com/s/nahzn46j4ni1xr4tb17g6kbbhnforb8n .
+
+**November Goals:**
+  - Review compliance workflow with Danianne and Simeon
+  - Begin development of training materials for creation and distribution of newsletters using Mailster
+  - Feature Development: Events
+  - Feature Development: staff profiles
+  - Usability testing of Equipment, Events, and Spaces
+  - Internal testing of Equipment, Events, and Spaces
+  - Meeting with Asia stakeholders
+  - Training session for all unit stakeholders - review most common mistakes and how to fix
+      -- Asia in November
+      -- All in December?
+  - News feeds into sites
+
+
+
 ## 2020-10-01
 
 _Executive Summary:_
