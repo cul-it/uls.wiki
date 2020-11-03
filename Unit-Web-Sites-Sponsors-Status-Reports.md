@@ -4,7 +4,7 @@ _Executive Summary:_
 
 In October, we completed four tasks, with three still in progress, and the future timeline was adjusted to move five tasks ahead. (These are detailed below.) There were fewer pandemic related distractions this month, although a few competing projects (FOLIO's Bug Fest week in particular) took some effort away from unit web sites.
 
-Overall, we are very confident that Asia can go live in January 2021 (meaning before the beginning of the Spring semester). Although it is still possible that Mann and Olin/Uris could go live in January, a more likely timeframe would be February or March, depending mainly on the following factors:
+Overall, we are very confident that Asia can go live in January 2021 (meaning before the beginning of the Spring semester). For Mann and Olin/Uris, a more likely timeframe would be February or March, depending mainly on the following factors:
   - the effort around changing pandemic policies, particularly concerning spaces and equipment, and
   - whether we think we could go live with features that are not fully implemented and keep enhancing the sites afterward. (An example might be initially just linking out to a LibCal feature and afterward working on a more direct integration with our sites.)
 
