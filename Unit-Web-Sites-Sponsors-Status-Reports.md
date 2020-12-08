@@ -3,12 +3,11 @@
 
 _Executive Summary:_
 
-In November, we completed five of seven tasks, while one remains in progress and one remains on the "back burner". The roadmap was adjusted to move three tasks ahead in the timeline and one task was tabled for the foreseeable future. We are on track for Asia to go live in January and for Mann and Olin/Uris to go live later in the first quarter 2021. An Asia go-live checklist is in place and effort is being focused on those tasks. The exact cutover date has yet to be decided with Asia.
+In November, we completed five of seven tasks, while one remains in progress and one remains on the "back burner." The roadmap was adjusted to move three tasks ahead in the timeline and one task was tabled for the foreseeable future. We are on track for Asia to go live in January and for Mann and Olin/Uris to go live later in the first quarter 2021. An Asia go-live checklist is in place and effort is being focused on those tasks. The exact cutover date has yet to be decided with Asia.
 
 The updated timeline can be found at: https://cornell.box.com/s/nahzn46j4ni1xr4tb17g6kbbhnforb8n
 
 _Detailed Updates:_
-
 
 **November summary:**
 
@@ -40,6 +39,12 @@ Review compliance workflow with Danianne and Simeon
 Feature Development: Equipment?
   - Still on hold.
   
+  
+Related work:
+  - Melissa is removing unit pages from the main site, having gotten approval from all unit heads.
+  - We met in early December to discuss a content management strategy for the main site and an accessibility compliance workflow.
+  - In January, we will discuss possible plans for updating the main site in 2021.    
+  
 
 **Roadmap updates:**
 
@@ -51,12 +56,6 @@ Training session for all unit stakeholders - review most common mistakes and how
  
 Begin development of training materials for creation and distribution of newsletters using Mailster
   - This is currently a requirement for Mann's launch.
-  
-  
-Related work:
-  - Melissa is removing unit pages from the main site, having gotten approval from all unit heads.
-  - We met in early December to discuss a content management strategy for the main site and an accessibility compliance workflow.
-  - In January, we will discuss possible plans for updating the main site in 2021.    
   
 **December goals:**
 
