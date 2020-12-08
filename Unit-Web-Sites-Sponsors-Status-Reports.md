@@ -1,3 +1,78 @@
+## 2020-12-08
+
+
+_Executive Summary:_
+
+In November, we completed five of seven tasks, while one remains in progress and one remains on the "back burner". The roadmap was adjusted to move three tasks ahead in the timeline and one task was tabled for the foreseeable future. We are on track for Asia to go live in January and for Mann and Olin/Uris to go live later in the first quarter 2021. An Asia go-live checklist is in place and effort is being focused on those tasks. The exact cutover date has yet to be decided with Asia.
+
+The updated timeline can be found at: https://cornell.box.com/s/nahzn46j4ni1xr4tb17g6kbbhnforb8n
+
+_Detailed Updates:_
+
+
+**November summary:**
+
+Feature Development: Events
+  - A script is in place to automatically populate Localist with LibCal events and then populate the sites. 
+  - Wireframes are being created, but the initial implementation is in place.
+  - There are very few events to display, even looking forward a year.
+  - Met with stakeholders in Olin (Emily, Eveline and Rob) to review workflow and address concerns. Similar meetings in the coming weeks are plannedd with Elizabeth in Communications, Michelle Eastman and Suzette. 
+
+Feature Development: staff profiles
+  - The team reviewed a working demo of the staff directory and profile card views, showing searching, sorting and faceting.
+  - Work continues, including import images (a Distributor pluginissue), accessibility, and responsiveness work needed also.
+
+Internal testing of Equipment, Events, and Spaces
+  - Ongoing testing with stakeholders is taking place as new features (such as staff profiles and events) are being developed.
+
+Meeting with Asia stakeholders
+  - Met with stakeholders late November, another meeting planned for mid-December and then again in early January when the exact cutover date will be determined.
+  - Reviewed features, and Kevin is addressing their feature enhancement requests for staff profiles and events. 
+  - Asia may not have all content updates done in time for launch, but they confirm that this should not delay launch and can be completed after.
+  - Kevin has a complete pre-launch checklist at: https://github.com/cul-it/uls/issues/935
+
+News feeds into sites
+  - Kevin, Sara and Tobi met to review Wordpress' blogging features and Tobi will begin entering Mann news, and then she will be able to train others. 
+
+Review compliance workflow with Danianne and Simeon
+  - Sara will follow up on this.
+  
+Feature Development: Equipment?
+  - Still on hold.
+  
+
+**Roadmap updates:**
+
+Usability testing of Equipment, Events, and Spaces
+  - The usability committee has not met in a while and the assumption is that nothing new will be done through the end fo the year. It was decided that this should be tabled for now and revisited in the first quarter next year.
+    
+Training session for all unit stakeholders - review most common mistakes and how to fix
+  - Will move this ahead on the roadmap as there is not much reason to have this training now.
+ 
+Begin development of training materials for creation and distribution of newsletters using Mailster
+  - This is currently a requirement for Mann's launch.
+  
+  
+Related work:
+  - Melissa is removing unit pages from the main site, having gotten approval from all unit heads.
+  - We met in early December to discuss a content management strategy for the main site and an accessibility compliance workflow.
+  - In January, we will discuss possible plans for updating the main site in 2021.    
+  
+**December goals:**
+
+  - Floormaps for remaining units if time allows
+  - Meet with Mann, Olin, and Asia stakeholders for progress update (Will meet with Jessa from Olin in December)
+  - Update migrated Olin/Uris, Asia, and Mann Content
+  - Usability testing of Equipment, Events, and Spaces
+  - Internal testing of Equipment, Events, and Spaces
+  - Floormaps training - stakeholders can build out features like photos and links
+  - News feeds into sites
+
+Kevin notes that other than Asia, no other site is asking for floormaps, so this may simply be addressed as needed going forward and we will otherwise redirect that effort toward things we know we need for launch.
+
+
+
+
 ## 2020-11-02
 
 _Executive Summary:_
