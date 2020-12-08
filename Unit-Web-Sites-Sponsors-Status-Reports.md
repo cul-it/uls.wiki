@@ -15,13 +15,13 @@ Feature Development: Events
   - A script is in place to automatically populate Localist with LibCal events and then populate the sites. 
   - Wireframes are being created, but the initial implementation is in place.
   - There are very few events to display, even looking forward a year.
-  - Met with stakeholders in Olin (Emily, Eveline and Rob) to review workflow and address concerns. Similar meetings in the coming weeks are plannedd with Elizabeth in Communications, Michelle Eastman and Suzette. 
+  - Met with stakeholders in Olin & Mann (Emily, Eveline and Rob) to review workflow and address concerns. Similar meetings in the coming weeks are plannedd with Elizabeth in Communications, Michelle Eastman and Suzette. 
 
 Feature Development: staff profiles
   - The team reviewed a working demo of the staff directory and profile card views, showing searching, sorting and faceting.
   - Work continues, including import images (a Distributor pluginissue), accessibility, and responsiveness work needed also.
 
-Internal testing of Equipment, Events, and Spaces
+Internal testing of Events
   - Ongoing testing with stakeholders is taking place as new features (such as staff profiles and events) are being developed.
 
 Meeting with Asia stakeholders
@@ -36,7 +36,7 @@ News feeds into sites
 Review compliance workflow with Danianne and Simeon
   - Sara will follow up on this.
   
-Feature Development: Equipment?
+Feature Development: Equipment & Spaces
   - Still on hold.
   
   
