@@ -42,8 +42,7 @@ Feature Development: Equipment?
   
 Related work:
   - Melissa is removing unit pages from the main site, having gotten approval from all unit heads.
-  - We met in early December to discuss a content management strategy for the main site and an accessibility compliance workflow.
-  - In January, we will discuss possible plans for updating the main site in 2021.    
+  - We met to discuss future main site development and content management. 
   
 
 **Roadmap updates:**
