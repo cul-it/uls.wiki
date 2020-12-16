@@ -122,27 +122,27 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
 
     
 ### Statements of need:
-  *Timeline plugin:*
-  Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. There is a need for a timeline view of some of the content on these sites, but many Wordpress plugins do not comply with the accessibility standards of University Policy 5.12 and cannot be made to comply without also incurring significant development and maintenance costs for the library.
+**Timeline plugin:**
+Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. There is a need for a timeline view of some of the content on these sites, but many Wordpress plugins do not comply with the accessibility standards of University Policy 5.12 and cannot be made to comply without also incurring significant development and maintenance costs for the library.
 
-  Solution: Staff have identified the WP Timeline plugin (https://codecanyon.net/item/wp-timeline-responsive-vertical-and-horizontal-timeline-plugin/17664690) as a low cost (currently $32.50/year) plugin that will likely fit our needs and fully comply with University Policy 5.12.
+Solution: Staff have identified the WP Timeline plugin (https://codecanyon.net/item/wp-timeline-responsive-vertical-and-horizontal-timeline-plugin/17664690) as a low cost (currently $32.50/year) plugin that will likely fit our needs and fully comply with University Policy 5.12.
 
-  *FacetWP:*
+**FacetWP:**
   Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. On these sites, there is need for the ability to have more control over the display of resources on the site, such as advanced filtering and sorting options for searches of site content.
 
-  Solution: Staff have identified the FacetWP plugin (https://facetwp.com/) as a low cost solution that fits our needs.
+Solution: Staff have identified the FacetWP plugin (https://facetwp.com/) as a low cost solution that fits our needs.
   
-  *RSS Aggregator:*
-  Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. There is a need for a flexible and configurable RSS aggregator for the site to enable critical functionality, such as retrieving new books from the library catalogue, syndicating content across these sites, etc.
+**RSS Aggregator:**
+Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. There is a need for a flexible and configurable RSS aggregator for the site to enable critical functionality, such as retrieving new books from the library catalogue, syndicating content across these sites, etc.
 
-  Solution: Staff have identified the WP RSS Aggregator plugin (https://www.wprssaggregator.com/) as a low cost solution that fits our needs.
+Solution: Staff have identified the WP RSS Aggregator plugin (https://www.wprssaggregator.com/) as a low cost solution that fits our needs.
 
-*Elementor Pro:*
+**Elementor Pro:**
 Need: We needed an interface builder to allow us to migrate two dozen library Drupal websites to Wwordpress, with a common, but customizable theme for each site to reduce staff effort and other costs associated with the development and maintenance of these sites.
 
 Solution: After careful evaluation of several options, Elementor Pro (https://elementor.com) fit our needs and is very cost effective.
 
-*Advanced Custom Fields Pro:*
+**Advanced Custom Fields Pro:**
 Need: Many of our most used websites, including the main library website at www.library.cornell.edu as well as over a dozen unit sites include customized, dynamic functionality that with a tool, could be developed and maintained without extensive programming needed.
 
 Solution: Advanced Custom Fields Pro (https://www.advancedcustomfields.com) allows us to quickly create and easily maintain core features on most heavily used websites.
