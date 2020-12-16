@@ -137,3 +137,12 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
 
   Solution: Staff have identified the WP RSS Aggregator plugin (https://www.wprssaggregator.com/) as a low cost solution that fits our needs.
 
+*Elementor Pro:*
+Need: We needed an interface builder to allow us to migrate two dozen library Drupal websites to Wwordpress, with a common, but customizable theme for each site to reduce staff effort and other costs associated with the development and maintenance of these sites.
+
+Solution: After careful evaluation of several options, Elementor Pro (https://elementor.com) fit our needs and is very cost effective.
+
+*Advanced Custom Fields Pro:*
+Need: Many of our most used websites, including the main library website at www.library.cornell.edu as well as over a dozen unit sites include customized, dynamic functionality that with a tool, could be developed and maintained without extensive programming needed.
+
+Solution: Advanced Custom Fields Pro (https://www.advancedcustomfields.com) allows us to quickly create and easily maintain core features on most heavily used websites.
