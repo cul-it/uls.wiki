@@ -113,9 +113,9 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
   - 2020-07-01: WP RSS Aggregator ($159.20/yr)
   - 2021-07-01: Smart Draw ($99 every 2 years)
   - 2021-05-19: WP Timeline plugin ($25/yr)
+  - 2021-07-01: Draw Attention (Flat rate, no renewal fee)
   
 ### Flat fee (no renewals)
-  - Draw Attention (Flat rate, no renewal fee)
   - Ultimate CSV Import/Export (Flat rate, no renewal fee)
   - Mailster (Flat rate, no renewal fee)
   - Relevanssi ($349 flat rate)
@@ -146,3 +146,8 @@ Solution: After careful evaluation of several options, Elementor Pro (https://el
 Need: Many of our most used websites, including the main library website at www.library.cornell.edu as well as over a dozen unit sites include customized, dynamic functionality that with a tool, could be developed and maintained without extensive programming needed.
 
 Solution: Advanced Custom Fields Pro (https://www.advancedcustomfields.com) allows us to quickly create and easily maintain core features on most heavily used websites.
+
+**Draw Attention**
+Need: A number of our unit library websites have a need for interactive maps of their sites, and more will likely follow. 
+
+Solution: After researching available options, the Draw Attention plugin allows us to most easily build and maintain these interactive maps and allows us to scale effort for this across multiple sites.
