@@ -1,3 +1,31 @@
+## 2021-01-11
+
+_Executive Summary:_
+
+We are currently still on schedule to launch Asia next week (that starts January 18). All major feature development work is done with a handful of small tasks that can be implemented once stakeholders finish all content updates. Another meeting will be held this week to check progress and continue training, but at present there are no blockers to launch. The complete and up-to-date pre-launch "checklist" is at https://github.com/cul-it/uls/issues/935 .
+
+
+_Detailed Updates:_
+
+Completed:
+  - Floormaps for remaining units if time allows: existing floormaps are in place and no others are planned right now.
+  - Feature Development: Events: The infrastructure is in place and Asia's events are ready.
+
+In progress:
+  - Meet with Mann, Olin, and Asia stakeholders for progress update: A meeting for Asia is scheduled for this week. Tobi will arrange a similar meeting with Jessa for Olin/Uris.
+  - Update migrated Olin/Uris, Asia, and Mann Content: For Asia, we are waiting for content updates from Jeff and Emily, which may also result in some additional development work. For Mann and Olin/Uris, Kevin will review again and training will be scheduled.
+  - Feature Development: staff profiles: Manolo and Nick are finishing up work to filter by languages and collections, but the basic features are ready for launch. Accessibility has also been verfied.
+  - News feeds into sites: Tobi met with Eveline for initial blog training and will follow up with them again as well as arrange similar training for Rob for Olin/Uris.
+
+The following were moved ahead on the timeline as they are either more relevant to the near-future Mann and Olin/Uris launches or are simply tasks in which there is nothing to do currently, although that could change:
+  - Training session for all unit stakeholders - review most common mistakes and how to fix: Training with Asia continues this week and Tobi will be arranging sessions with Mann and Olin/Uris staff soon.
+  - Internal testing of Equipment, Events, and Spaces: No known work at this time, although we are hesitant to say it is done.
+  - Floormaps training - stakeholders can build out features like photos and links: This will be done for Mann.
+  - WWW usability research: to be started after launch of unit sites, possibly in a new project.
+
+The updated project timeline can be found at: https://cornell.box.com/s/nahzn46j4ni1xr4tb17g6kbbhnforb8n
+
+
 ## 2020-12-08
 
 
