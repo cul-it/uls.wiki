@@ -10,6 +10,7 @@ _Detailed Updates:_
 Completed:
   - Floormaps for remaining units if time allows: existing floormaps are in place and no others are planned right now.
   - Feature Development: Events: The infrastructure is in place and Asia's events are ready.
+  - Review compliance workflow with Bonna and Simeon: Sara emailed "Unit Website Compliance Workflow" document to Bonna and Simeon on 1/12.
 
 In progress:
   - Meet with Mann, Olin, and Asia stakeholders for progress update: A meeting for Asia is scheduled for this week. Tobi will arrange a similar meeting with Jessa for Olin/Uris.
