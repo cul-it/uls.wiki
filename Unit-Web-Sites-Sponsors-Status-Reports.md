@@ -1,3 +1,24 @@
+## 2021-02-08
+
+_Executive Summary:_
+
+Asia launched as planned and without any issues. There have been few support requests and the stakeholders seem to be managing the content well on their own. The team is now focusing attention on the Mann and Olin/Uris launches. Four of our planned tasks to be completed by the end of January have been completed and three remain in progress. 
+
+_Detailed Updates:_
+
+Completed:
+  - Launch Asia: The new Asia site launched on 1/19 as planned. Stakeholders are managing content well without making many mistakes or needing much support.  
+  - Meet with Mann, Olin, and Asia stakeholders for progress update: All stakeholders are currently up-to-date on progress as everyone is working closely on final updates.
+  - Update migrated Olin/Uris, Asia, and Mann Content: All known content has migrated and being managed in Wordpress.
+  - Feature Development: staff profiles: The application is now in CULU (unified) theme. Developers continue to make a few enhancements and then will switch Asia to it. Nick will work with Tobi to clean up Mann's staff profiles. Placeholder data is in place for Olin/Uris. 
+
+In progress:
+  - Begin development of training materials for creation and distribution of newsletters using Mailster: Kevin plans to address this this month.
+  - Training session for all unit stakeholders - review most common mistakes and how to fix: This has not been set up yet, and may not be necessary yet and content managers seem to be doing well on their own, needing little support and not making many errors.
+  - News feeds into sites: This is still in progress. Functionality is there (both Mann and Olin/Uris will use out-of-the-box blog functionality), just need to add content. 
+
+The updated project timeline can be found at: https://cornell.box.com/s/nahzn46j4ni1xr4tb17g6kbbhnforb8n
+
 ## 2021-01-11
 
 _Executive Summary:_
