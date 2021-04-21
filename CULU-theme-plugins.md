@@ -92,6 +92,8 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
 
 ## Purchasing Plugins (2020/Covid procedures)
 
+2021 update: These plugins are discretionary and need to go on Simeon's discretionary spending Excel file which gets approved on Thursday mornings.  If it has been a year, a Statement of Need is required. (https://it.cornell.edu/itgovernance-project-management/2-submit-it-statement-need)
+
 ### Process:
   - use account: "L85" (Description: "CUL-IT General")
   - business purpose: Plugins enabling critical functionality on multiple library websites.
