@@ -45,7 +45,7 @@ If you get this error:
    ```
    Fatal error: Allowed memory size of 1610612736 bytes exhausted (tried to allocate 4096 bytes) in phar:///usr/local/bin/composer.phar/src/Composer/DependencyResolver/RuleWatchGraph.php on line 52
    ```
-Type, `export COMPOSER_MEMORY_LIMIT=-1`, for fixing the error and then run again, `composer install`
+   Type, `export COMPOSER_MEMORY_LIMIT=-1`, for fixing the error and then run again, `composer install`
 
 15. Go to sourcetree and commit yout changes
 
@@ -56,13 +56,13 @@ Type, `export COMPOSER_MEMORY_LIMIT=-1`, for fixing the error and then run again
 18. After that jenkings will [kick off a
 job](https://awsjenkins.library.cornell.edu/view/WordPress/job/ci-jenkins-pantheon-wordpress/)
 
-Then go to patheon and check
-[Continuous Integration Jenkins Pantheon Wordpress]
-h(ttps://dashboard.pantheon.io/sites/a700ef3d-b210-44c1-8563-68a10650aa74#dev/code)
-Jenkins will create a multidev env and merge into dev. Check jenkins jobs number which will be the name of the muiltidev
-branch.
+   Then go to patheon and check
+   [Continuous Integration Jenkins Pantheon Wordpress]
+   (https://dashboard.pantheon.io/sites/a700ef3d-b210-44c1-8563-68a10650aa74#dev/code)
+   Jenkins will create a multidev env and merge into dev. Check jenkins jobs number which will be the name of the muiltidev
+   branch.
 
-If job runs succesfullty go to develop branch on ci-jenkins-pantheon-wordpress
+   If job runs succesfullty go to develop branch on ci-jenkins-pantheon-wordpress
 
 19. Create a new release.
 
@@ -70,9 +70,9 @@ If job runs succesfullty go to develop branch on ci-jenkins-pantheon-wordpress
 
 21. Go to git flow and finish current release
 
-22. Name yout tag. Ex: New upstream version
+22. Name your tag. Ex: New upstream version
 
-23. go to master branch and push to github master. Jenkin will run again over the master branch.
+23. Go to master branch and push to github master. Jenkin will run again over the master branch.
 
 24. If test is successful go to wp-ci-library-cornell-edu and see if there is a new upstream.
 
@@ -83,7 +83,7 @@ If job runs succesfullty go to develop branch on ci-jenkins-pantheon-wordpress
 27. 
   ```
   git clone
-ssh://codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb@codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb.drush.in:2222/~/repository.git
+  ssh://codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb@codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb.drush.in:2222/~/repository.git
 wp-ci-library-cornell-edu
    ```
 
