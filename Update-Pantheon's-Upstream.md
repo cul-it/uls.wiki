@@ -1,5 +1,4 @@
-
-`WORK IN PROGRESS`
+# Update Pantheon's Upstream
 
 1. Go to upstream test site, [wp-ci-library-cornell-edu](https://dashboard.pantheon.io/sites/dc350742-a957-418f-a533-c23ff53b78eb)
 
@@ -35,16 +34,16 @@ plugins. If you need to updated paid plugin, update them in their respectives re
 12. Open `composer.json` file and update this file based on the changes of the `changelog.md` file
 
 13. Go to terminal
-   ```
-   rm composer.lock
-   ```
+    ```
+    rm composer.lock
+    ```
 
 14. Then run
     ```
     composer install
     ```
 
-If you get this error:
+   If you get this error:
    ```
    Fatal error: Allowed memory size of 1610612736 bytes exhausted (tried to allocate 4096 bytes) in phar:///usr/local/bin/composer.phar/src/Composer/DependencyResolver/RuleWatchGraph.php on line 52
    ```
@@ -81,30 +80,28 @@ job](https://awsjenkins.library.cornell.edu/view/WordPress/job/ci-jenkins-panthe
 
 25. Apply upstream
 
-26. Create a local instance of wp-ci-library-cornell-edu (test site)
-
-27. 
-  ```
+26. Create a local instance of wp-ci-library-cornell-edu (test site). Clone repo:
+    ```
   git clone
   ssh://codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb@codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb.drush.in:2222/~/repository.git
 wp-ci-library-cornell-edu
    ```
 
-28. Click on git flow and accept
+27. Click on git flow and accept
 
-29. Select develop branch
+28. Select develop branch
 
-30. Go to git flow and create a feature branch
+29. Go to git flow and create a feature branch
 ex: Feature name: build_x_x_x
 
-31. Go to repo in command line and run composer install.
+30. Go to repo in command line and run composer install.
 
-32. Commit your changes. ex: Update artifacts.
+31. Commit your changes. ex: Update artifacts.
 
-33. Go to git flow and finish current feature.
+32. Go to git flow and finish current feature.
 
-34. Start new release
+33. Start new release
 
-8. Finish release and tag name ex: artifacts
+34. Finish release and tag name ex: artifacts
 
-9. Push develop into master
+35. Push develop into master
