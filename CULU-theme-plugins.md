@@ -131,12 +131,12 @@ Need: We are in the process of migrating two dozen library Drupal websites to Wo
 Solution: Staff have identified the WP Timeline plugin (https://codecanyon.net/item/wp-timeline-responsive-vertical-and-horizontal-timeline-plugin/17664690) as a low cost (currently $32.50/year) plugin that will likely fit our needs and fully comply with University Policy 5.12.
 
 **FacetWP:**
-  Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. On these sites, there is need for the ability to have more control over the display of resources on the site, such as advanced filtering and sorting options for searches of site content.
+  Need: We have migrated two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. On these sites, there is an onoging need for the ability to have more control over the display of resources on the site, such as advanced filtering and sorting options for searches of site content.
 
 Solution: Staff have identified the FacetWP plugin (https://facetwp.com/) as a low cost solution that fits our needs.
   
 **RSS Aggregator:**
-Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. There is a need for a flexible and configurable RSS aggregator for the site to enable critical functionality, such as retrieving new books from the library catalogue, syndicating content across these sites, etc.
+Need: We have migrated two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. There is a ongoing need for a flexible and configurable RSS aggregator for the site to enable critical functionality, such as retrieving new books from the library catalogue, syndicating content across these sites, etc.
 
 Solution: Staff have identified the WP RSS Aggregator plugin (https://www.wprssaggregator.com/) as a low cost solution that fits our needs.
 
