@@ -98,11 +98,9 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
   - use account: "L85" (Description: "CUL-IT General")
   - business purpose: Plugins enabling critical functionality on multiple library websites.
   - no confidential or restricted data
-  - A TRA is needed for new ones, or the purchase will be stopped. 
-       - Anyone can go to https://itgov.it.cornell.edu click "Submit a Statement of Need," paste in text below and list Debra as the ITSG director. There may be a followup request from CIT on WA (that’s Darcy) or a TRA (that’s Paul Owens or Phil).
-  - existing plugins all have TRAs on file
-  - A statement of need is also needed for each or the purchase will be stopped. Phil submits to CIT and they review in a regular meeting. Like TRA, Phil will let me know when this is OK'd so I can move ahead with purchase.
-    - Phil sent me an example, and in the journal below, I have the timeline text I wrote. Phil advises that it is good to tie it to current organizational priorities like accessbility.
+
+  - A statement of need is needed for each or the purchase will be stopped. Anyone can go to https://itgov.it.cornell.edu click "Submit a Statement of Need," paste in text below and list Debra as the ITSG director. There may be a followup request from CIT on WA (that’s Darcy) or a TRA (that’s Paul Owens or Phil).
+  - Existing plugins all have TRAs on file, otherwise, they will let us know if one is needed.
   - Per Ken's message below, any discretionary spending request now has to come with my approval and then get approved by Gerald. I have put a copy of Ken's spreadsheet in our box folder at: https://cornell.app.box.com/file/659286135596 Procedure should be:
       1) Enter information in spreadsheet
       2) Slack or email me to check that I understand and can advocate
