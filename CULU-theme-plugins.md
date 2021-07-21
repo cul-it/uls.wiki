@@ -99,7 +99,7 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
   - business purpose: Plugins enabling critical functionality on multiple library websites.
   - no confidential or restricted data
   - A TRA is needed for new ones, or the purchase will be stopped. 
-      -- Anyone can go to https://itgov.it.cornell.edu click "Submit a Statement of Need," paste in text below and list Debra as the ITSG director. There may be a followup request from CIT on WA (that’s Darcy) or a TRA (that’s Paul Owens or Phil).
+       - Anyone can go to https://itgov.it.cornell.edu click "Submit a Statement of Need," paste in text below and list Debra as the ITSG director. There may be a followup request from CIT on WA (that’s Darcy) or a TRA (that’s Paul Owens or Phil).
   - existing plugins all have TRAs on file
   - A statement of need is also needed for each or the purchase will be stopped. Phil submits to CIT and they review in a regular meeting. Like TRA, Phil will let me know when this is OK'd so I can move ahead with purchase.
     - Phil sent me an example, and in the journal below, I have the timeline text I wrote. Phil advises that it is good to tie it to current organizational priorities like accessbility.
