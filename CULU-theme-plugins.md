@@ -101,11 +101,10 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
 
   - A statement of need is needed for each or the purchase will be stopped. Anyone can go to https://itgov.it.cornell.edu click "Submit a Statement of Need," paste in text below and list Debra as the ITSG director. There may be a followup request from CIT on WA (that’s Darcy) or a TRA (that’s Paul Owens or Phil).
   - Existing plugins all have TRAs on file, otherwise, they will let us know if one is needed.
-  - Per Ken's message below, any discretionary spending request now has to come with my approval and then get approved by Gerald. I have put a copy of Ken's spreadsheet in our box folder at: https://cornell.app.box.com/file/659286135596 Procedure should be:
+  - From Simeon: Per Ken's message below, any discretionary spending request now has to come with my approval. I have put a copy of Ken's spreadsheet in our box folder at: https://cornell.app.box.com/file/659286135596 Procedure should be:
       1) Enter information in spreadsheet
-      2) Slack or email me to check that I understand and can advocate
-      3) On a Thursday afternoon I will take a copy and forward to Michelle
-      4) Get approvals back from Gerald the following Monday, follow up with Meredith once TRA/SoN are in place.
+      2) Slack or email me (Simeon) for approval.
+      3) Follow up with Meredith once TRA/SoN are in place.
 
 ### Subscriptions:
   - 2021-12-19: Advanced Custom Fields Pro ($249/yr)
