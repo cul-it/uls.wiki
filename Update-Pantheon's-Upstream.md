@@ -82,8 +82,7 @@ job](https://awsjenkins.library.cornell.edu/view/WordPress/job/ci-jenkins-panthe
 
 26. Create a local instance of wp-ci-library-cornell-edu (test site). Clone repo: 
     ```
-    git clone ssh://codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb@codeserver.dev.dc350742-a957-418f-a533- 
-    c23ff53b78eb.drush.in:2222/~/repository.git wp-ci-library-cornell-edu
+    git clone ssh://codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb@codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb.drush.in:2222/~/repository.git wp-ci-library-cornell-edu
     ```
 27. Click on git flow and accept
 
