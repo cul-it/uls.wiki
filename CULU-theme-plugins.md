@@ -107,7 +107,6 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
       3) Follow up with Meredith once TRA/SoN are in place.
 
 ### Subscriptions:
-  - 2021-12-19: Advanced Custom Fields Pro ($249/yr)
   - 2021-12-19: Elementor Pro ($149.25/yr)
   - 2021-07-01: FacetWP ($199.20/yr)
   - 2021-07-01: WP RSS Aggregator ($159.20/yr)
@@ -115,6 +114,7 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
   - 2021-05-19: WP Timeline plugin ($25/yr) (done for 2021)
     
 ### Flat fee (no renewals)
+  - 2021-12-19: Advanced Custom Fields Pro ($249, Flat rate, no renewal fee)
   - 2021-07-01: Draw Attention (Flat rate, no renewal fee)
   - Ultimate CSV Import/Export (Flat rate, no renewal fee)
   - Mailster (Flat rate, no renewal fee)
