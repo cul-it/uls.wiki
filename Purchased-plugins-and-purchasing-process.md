@@ -26,13 +26,6 @@
 1. Follow up with Rachel once SofN, TRA and/or WA are approved.
 
 
-  - A statement of need is needed for each or the purchase will be stopped. Anyone can go to https://itgov.it.cornell.edu click "Submit a Statement of Need," paste in text below and l. There may be a followup request from CIT on WA or a TRA.
-  - Existing plugins all have TRAs on file, otherwise, they will let us know if one is needed.
-  - From Simeon: Per Ken's message below, any discretionary spending request now has to come with my approval. I have put a copy of Ken's spreadsheet in our box folder at: https://cornell.app.box.com/file/659286135596 Procedure should be:
-      1) Enter information in spreadsheet
-      2) Slack or email me (Simeon) for approval.
-      3) Follow up with Meredith once TRA/SoN are in place. 
-
 ***
 
     
