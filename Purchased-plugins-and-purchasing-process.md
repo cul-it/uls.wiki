@@ -1,4 +1,4 @@
-### Purchased plugins
+## Purchased plugins
 
 | Name of software            | Last purchased | Last Price   | Auto-renewal    | Notes                                                                             |
 |-----------------------------|----------------|--------------|-----------------|-----------------------------------------------------------------------------------|
@@ -12,11 +12,10 @@
 | WP Timeline                 | 5/31/2020      | $25.00       | No              | Six months of free support                                                        |
 | Ultimate CSV Import/Export  | ?              | ?            | No              | Flat rate                                                                         
 
-### Purchasing plugins
 
-## Purchasing Plugins (2020/Covid procedures)
+## Purchasing plugins (2020/Post COVID procedures)
 
-2021 update: These plugins are discretionary and need to go on Simeon's discretionary spending Excel file which gets approved on Thursday mornings.  If it has been a year, a Statement of Need is required. (https://it.cornell.edu/itgovernance-project-management/2-submit-it-statement-need)
+2021 update: These plugins are discretionary and need to go on Simeon's discretionary spending Excel file which gets approved on Thursday mornings.  If it has been a year, a Statement of Need is required. (https://it.cornell.edu/itgovernance-project-management/2-submit-it-statement-need).
 
 ### Process:
   - use account: "L85" (Description: "CUL-IT General")
