@@ -19,9 +19,9 @@
 
 ### Process:
 1. Enter information on [discretionary spending spreadsheet](https://cornell.app.box.com/file/659286135596).
-** Use account: "L85" (Description: "CUL-IT General")
-** Business purpose: Plugins enabling critical functionality on multiple library websites.
-** Slack or email Simeon for approval
+    * Use account: "L85" (Description: "CUL-IT General")
+    * Business purpose: Plugins enabling critical functionality on multiple library websites.
+    * Slack or email Simeon for approval
 1. Got to [IT Governance](https://itgov.it.cornell.edu) to submit SofN, TRA and/or WA. 
 1. Follow up with Rachel once SofN, TRA and/or WA are approved.
 
