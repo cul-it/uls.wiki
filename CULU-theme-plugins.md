@@ -106,6 +106,18 @@ Add that URL as a feed in the WP RSS Aggregator plugin the Unit's WordPress inst
       2) Slack or email me (Simeon) for approval.
       3) Follow up with Meredith once TRA/SoN are in place.
 
+### Plugin summary
+| Name of software       | Last purchased | Last Price   | Auto-renewal    | Notes                                                                             |
+|------------------------|----------------|--------------|-----------------|-----------------------------------------------------------------------------------|
+| Advanced Custom Fields | 12/18/2018     | 100.00 (AUD) | No              | Flat rate                                                                         |
+| Draw Attention         | 1/21/2021      | $74.40       | No              | One year of free updates                                                          |
+| Elementor Pro          | 12/19/2021     | $149.25      | Yes, annually   |                                                                                   |
+| FacetWP                | 7/26/2021      | $249.00      | Yes, annually   | Professional version (25 sites)                                                   |
+| Mailster               | 10/30/2019     |              | No              | Six months of free updates, Purchased through CodeCanyon                          |
+| SmartDraw              | 12/6/2021      | $119.40      | Yes, biannually |                                                                                   |
+| RSS Aggregator Bundle  | 7/31/2021      | $199.00      | Yes, annually   | Bundle comes with Categories, Keyword Filtering and Templates (separate licenses) |
+
+
 ### Subscriptions:
   - 2021-12-19: Elementor Pro ($149.25/yr)
   - 2021-07-01: FacetWP ($199.20/yr)
