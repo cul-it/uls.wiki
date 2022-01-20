@@ -9,7 +9,7 @@
 | Mailster                    | 10/30/2019     |              | No              | Six months of free updates, Purchased through CodeCanyon                          |
 | SmartDraw                   | 12/6/2021      | $119.40      | Yes, biannually |                                                                                   |
 | RSS Aggregator Bundle       | 7/31/2021      | $199.00      | Yes, annually   | Bundle comes with Categories, Keyword Filtering and Templates (separate licenses) |
-| WP Timeline                 | 5/31/2020      | $25.00       | No              | Six months of free support                                                        |
+| WP Timeline                 | 5/31/2020      | $25.00       | No              | Six months of free support, Purchased through CodeCanyon                                                                                |
 | Ultimate CSV Import/Export  | ?              | ?            | No              | Flat rate                                                                         
 
 
