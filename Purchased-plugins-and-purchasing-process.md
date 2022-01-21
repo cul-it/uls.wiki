@@ -30,6 +30,31 @@
 
     
 ### Statements of need:
+
+**Draw Attention** https://itgov.it.cornell.edu/sons/2972 
+
+Abstract: Students/patrons utilize the library for many of it's services and resources, including physical materials in our stacks and spaces for studying or meeting with groups. Draw Attention allows us to provide interactive floor maps to meet this need.
+
+Explanation (Issue/Opportunity): Through user research, including surveys, interviews and analyzing website usage, it was identified that floor maps for our unit libraries are important to our users. Many of our libraries are large and users need a way to easily find resources, such as a service point, book on a stack using a call number, or a space to study or meet with colleagues. 
+
+Solution: Draw Attention allows us to provide interactive and accessible (compliant with WCAG 2.1 AA) floor maps for several unit libraries and it's compatible with SmartDraw (previously purchased and renewed) used to create the floor maps.
+
+**Elementor Pro** https://itgov.it.cornell.edu/sons/2912
+
+Abstract: Our library unit sites are using Elementor Pro for site templates, interface design and content editing.
+
+Explanation (Issue/Opportunity): The Library maintains several applications and websites, including 16 unit library sites. Elementor Pro allows our designers/developers to more easily create and maintain site templates and interface design elements in WordPress. It also allows our content contributors to more easily create, edit and maintain their own content.
+
+Solution: After careful evaluation of several options, it was determined that Elementor Pro (https://elementor.com) fits our needs and is cost effective.
+
+**SmartDraw** https://itgov.it.cornell.edu/sons/2742
+
+Abstract: SmartDraw allows us to create floor maps for each of the unit libraries with outputs that result in similar styling and the same icons, colors and legends for all libraries. SmartDraw works with the DrawAttention plugin to make it interactive.
+
+Explanation (Issue/Opportunity): Through user research, including surveys, interviews and analyzing website usage, it was identified that floor maps are important to our users. As a result, we researched our options in creating and displaying floor maps in a similar or unified way for all unit sites. We determined that SmartDraw is compatible with DrawAttention to make the floor maps interactive and accessible-compliant with WCAG 2.1 AA.
+
+Solution: UX team has identified SmartDraw as a low-cost solution that meets our needs.
+
 **Timeline plugin:**
 Need: We are in the process of migrating two dozen library Drupal websites to Wordpress with a common theme to reduce time and other costs associated with their development and maintenance. There is a need for a timeline view of some of the content on these sites, but many Wordpress plugins do not comply with the accessibility standards of University Policy 5.12 and cannot be made to comply without also incurring significant development and maintenance costs for the library.
 
@@ -45,17 +70,8 @@ Need: We have migrated two dozen library Drupal websites to Wordpress with a com
 
 Solution: Staff have identified the WP RSS Aggregator plugin (https://www.wprssaggregator.com/) as a low cost solution that fits our needs.
 
-**Elementor Pro:**
-Need: We needed an interface builder to allow us to migrate two dozen library Drupal websites to Wwordpress, with a common, but customizable theme for each site to reduce staff effort and other costs associated with the development and maintenance of these sites.
-
-Solution: After careful evaluation of several options, Elementor Pro (https://elementor.com) fit our needs and is very cost effective.
-
 **Advanced Custom Fields Pro:**
 Need: Many of our most used websites, including the main library website at www.library.cornell.edu as well as over a dozen unit sites include customized, dynamic functionality that with a tool, could be developed and maintained without extensive programming needed.
 
 Solution: Advanced Custom Fields Pro (https://www.advancedcustomfields.com) allows us to quickly create and easily maintain core features on most heavily used websites.
 
-**Draw Attention**
-Need: A number of our unit library websites have a need for interactive maps of their sites, and more will likely follow. 
-
-Solution: After researching available options, the Draw Attention plugin allows us to most easily build and maintain these interactive maps and allows us to scale effort for this across multiple sites.
