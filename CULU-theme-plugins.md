@@ -60,6 +60,12 @@ https://github.com/cul-it/wp-libcal-hours
 By Tahir Poduska
 
 ***
+	
+### Mailster
+[Mailster](https://mailster.co/) is a plugin purchased from Code Canyon that has been heavily modified to fit the needs of CUL unit sites. Edits have been made to allow for the integration of Mailgun mailing lists as subscribers. The ability of the Mailing List in WordPress to be able to unsubscribe has been removed, as this is handled solely in Mailgun. Templates have been created for Mann's Mannifest and Catherwood's Workplace Issues Today. A copy of our mailster edits can be found in the Pantheon repos for [Mann](https://dashboard.pantheon.io/sites/5674acf5-0b9f-47d9-b560-48ac3a376f40) and [Catherwood](https://dashboard.pantheon.io/sites/1d4cf8dc-dcef-4f4e-adef-7f7a2e2d3e0c), or in [Box](https://cornell.box.com/s/q1wok59wfi47iuyfe4art983ockcw40w).
+By Kevin Kidwell
+
+***
 
 ### WP-CFM
 WordPress Configuration Management
