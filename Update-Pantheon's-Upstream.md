@@ -1,6 +1,6 @@
 # Update Pantheon's Upstream
 
-1. Go to upstream test site, [wp-ci-library-cornell-edu](https://dashboard.pantheon.io/sites/dc350742-a957-418f-a533-c23ff53b78eb)
+1. Go to upstream test site, [uls-upstream-test](https://dashboard.pantheon.io/sites/0658f75c-a906-4cc2-9c57-44a8177e65e5#dev/code)
 
 2. Click on admin development site
 
