@@ -78,27 +78,5 @@ job](https://awsjenkins.library.cornell.edu/view/WordPress/job/ci-jenkins-panthe
 
 24. If test is successful go to wp-ci-library-cornell-edu and see if there is a new upstream.
 
-25. Apply upstream
+25. [Apply upstream](https://github.com/cul-it/uls/wiki/Updating-live-sites-to-the-latest-upstream) 
 
-26. Create a local instance of wp-ci-library-cornell-edu (test site). Clone repo: 
-    ```
-    git clone ssh://codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb@codeserver.dev.dc350742-a957-418f-a533-c23ff53b78eb.drush.in:2222/~/repository.git wp-ci-library-cornell-edu
-    ```
-27. Click on git flow and accept
-
-28. Select develop branch
-
-29. Go to git flow and create a feature branch
-ex: Feature name: build_x_x_x
-
-30. Go to repo in command line and run composer install.
-
-31. Commit your changes. ex: Update artifacts.
-
-32. Go to git flow and finish current feature.
-
-33. Start new release
-
-34. Finish release and tag name ex: artifacts
-
-35. Push develop into master
