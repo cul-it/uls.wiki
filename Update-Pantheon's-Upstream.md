@@ -2,7 +2,7 @@
 
 1. Go to upstream test site, [uls-upstream-test](https://dashboard.pantheon.io/sites/0658f75c-a906-4cc2-9c57-44a8177e65e5#dev/code)
    * Make sure the test site has the latest upstream. 
-   * If site needs to be updated. Apply the upstream. Create a local instance. Run composer instance. Commit and push the changes created by running composer install.
+   * If site needs to be updated. Apply the upstream. Create a local instance. Run composer install. Commit and push the changes created by running composer install.
 
 2. Click on admin development site (make sure the site is in SFTP mode, so you can check what plugins need to be updated)
 
