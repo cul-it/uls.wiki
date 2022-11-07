@@ -6,7 +6,7 @@
 
 2. Click on admin development site (make sure the site is in SFTP mode, so you can check what plugins need to be updated)
 
-3. Check plugins updates, core updates, and core theme updates
+3. Check plugins updates, core updates, and core theme updates to be added to the new upstream
 
 4. Go to Wordpress (WP) dashboard and click on updates to check plugins compatibility with WordPress core latest version
 installed in your wp instance
