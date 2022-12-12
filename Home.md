@@ -43,4 +43,8 @@
 
 ***
 
+* [Add/Edit/Delete profiles](https://github.com/cul-it/uls/wiki/Add-edit-delete-staff-profiles)
+
+***
+
 * [Terminology](https://github.com/cul-it/uls/wiki/Terminology)
