@@ -8,5 +8,5 @@ In the past, we used to distribute the photo to a [central repo](https://live-ul
 You can delete a staff profile at the unit level.
 
 **TROUBLESHOOTING**
--If you don't see the changes immediately, sometimes it is necessary to go to pantheon and delete the cache for the [staff pantheon instance](https://dashboard.pantheon.io/sites/2845285d-0b3c-47c1-9df3-29a15a558309#live/deploys).
--Check that the publish date is not in the future.
+* If you don't see the changes immediately, sometimes it is necessary to go to pantheon and delete the cache for the live unit site.
+* Check that the publish date is not in the future.
