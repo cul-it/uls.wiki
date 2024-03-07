@@ -1,8 +1,7 @@
 **ADD/EDIT**
 
-To add or edit a staff follow instructions in the [Box Documentation](https://cornell.box.com/s/53nvqbrqlzuuxk30k7b2m7f5bqnt2z46). Some editors depending on the role won't be able to distribute the photo. I think admin can only do that.
-We add the staff on the units site. 
-In the past, we used to distribute the staff profile to a [Central Repo](https://live-uls-library-cornell-edu.pantheonsite.io/wp/wp-admin/edit.php?post_type=staff) but that is no longer the case. The staff profiles are still using the Vue.js code.
+To add or edit a staff follow instructions in the [Box Documentation](https://cornell.box.com/s/53nvqbrqlzuuxk30k7b2m7f5bqnt2z46). 
+We add the staff on the units site. In the past, we used to distribute the staff profile to a [Central Repo](https://live-uls-library-cornell-edu.pantheonsite.io/wp/wp-admin/edit.php?post_type=staff) but that is no longer the case. The staff profiles are still using the Vue.js code.
 
 
 **DELETE**
