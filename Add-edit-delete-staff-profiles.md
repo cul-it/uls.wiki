@@ -1,6 +1,6 @@
 **ADD/EDIT/DELETE**
 
-To add, edit, delete a staff profile for a unit library site, follow instructions in the [Box Documentation](https://cornell.box.com/s/53nvqbrqlzuuxk30k7b2m7f5bqnt2z46). 
+To add, edit, delete a staff profile for a unit library site, follow instructions in the [Box Documentation](https://cornell.box.com/s/8i0u42a2ooh13yn9iqf0kthwjg5ep62w). 
 In the past, we would have a step to distribute the staff profile to a [Central Repo](https://live-uls-library-cornell-edu.pantheonsite.io/wp/wp-admin/edit.php?post_type=staff) but that is no longer the case. The staff profiles are still using the Vue.js code.
 
 You can delete a staff profile at the unit level.
